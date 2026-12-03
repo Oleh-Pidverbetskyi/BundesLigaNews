@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="gu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Results</title>
+    <meta name="description" content="Main" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="index" />
+    <link rel="icon" type="image/webp" href="/assets/images/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_right_alt"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script type="module" crossorigin src="/assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/styles/main.css">
+  </head>
+
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top__inner">
+            <ul class="header-top__menu">
+              <li class="header-top__menu-item">
+                <a href="/contacts" class="header-top__menu-link">Contacts</a>
+              </li>
+              <li class="header-top__menu-item header-top-menu-link--bord">
+                <a href="/contacts" class="header-top__menu-link">Media Area</a>
+              </li>
+              <li class="header-top__menu-item">
+                <a
+                  href="#partners"
+                  class="header-top__menu-link header-top-menu-link--bord"
+                  >Partners</a
+                >
+              </li>
+            </ul>
+            <ul class="header-top-list">
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">Broadcaster</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link"> Common Ground </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">DFL</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none">
+                  <img
+                    class="header-top-list__link-img"
+                    src="/assets/images/logo.webp"
+                    alt="BundesLiga App"
+                  />
+                  <span class="header-top-list__link-text">Bundesliga App</span>
+                </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none"
+                  ><img
+                    class="header-top-list__link-img"
+                    src="/assets/images/logo.webp"
+                  /><span class="header-top-list__link-text"
+                    >fantasy manager</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navigation">
+        <div class="container">
+          <div class="navigation__inner">
+            <a href="/" class="logo">
+              <img
+                class="logo__img"
+                src="/assets/images/logo.webp"
+                alt="main logo"
+              />
+            </a>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/">home</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/news">news</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/schedule">schedule</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/results">results</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/standings">Standings</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/reviews">reviews</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/videos">Videos</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/post">post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/video-post">video post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/clubs">Clubs</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/club">Club</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/player">player</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/contacts">Contacts</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navigation__list navigation-mobile">
+          <li class="navigation__item">
+            <a class="navigation__link" href="/"> home </a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/news">news</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/schedule">schedule</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/results">results</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/standings">standings</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/reviews">Reviews</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/videos">Videos</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/post">post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/video-post">video post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/clubs">Clubs</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/club">Club</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/player">player</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/contacts">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="schedule">
+        <div class="container">
+          <div class="schedule__standart-title-wrap">
+            <h1 class="schedule__standart-title">Results</h1>
+            <nav aria-label="breadcrumb">
+              <ul class="breadcrumbs" data-breadcrumbs-current>
+                <li class="breadcrumbs__item">
+                  <a href="/" class="breadcrumbs__link">Home</a>
+                  <span class="material-symbols-outlined">
+                    arrow_right_alt
+                  </span>
+                </li>
+                <li class="breadcrumbs__item" aria-current="page"></li>
+              </ul>
+            </nav>
+          </div>
+
+          <h2 class="schedule__title calendar__title">Matchday 6</h2>
+          <h3 class="schedule__subtitle calendar__subtitle">
+            Season 2024-2025
+          </h3>
+
+          <div class="controls">
+            <div class="dropdown-container">
+              <select id="season">
+                <option value="2024-2025">2024-2025</option>
+                <option value="2023-2024">2023-2024</option>
+                <option value="2022-2023">2022-2023</option>
+                <option value="2021-2022">2021-2022</option>
+                <option value="2020-2021">2020-2021</option>
+              </select>
+            </div>
+
+            <div class="dropdown-container">
+              <select id="matchday">
+                <option value="15">Matchday 15</option>
+                <option value="16" selected>Matchday 16</option>
+                <option value="17">Matchday 17</option>
+              </select>
+            </div>
+
+            <div class="dropdown-container">
+              <select id="clubs">
+                <option value="all">All Clubs</option>
+                <option value="bayern">FC Bayern München</option>
+                <option value="dortmund">Borussia Dortmund</option>
+                <option value="leipzig">RB Leipzig</option>
+                <option value="leverkusen">Bayer 04 Leverkusen</option>
+                <option value="frankfurt">Eintracht Frankfurt</option>
+                <option value="wolfsburg">VfL Wolfsburg</option>
+                <option value="stuttgart">VfB Stuttgart</option>
+                <option value="stpauli">FC St. Pauli</option>
+                <option value="mainz">FSV Mainz 05</option>
+                <option value="union">1. FC Union Berlin</option>
+                <option value="freiburg">SC Freiburg</option>
+                <option value="hoffenheim">TSG Hoffenheim</option>
+                <option value="augsburg">FC Augsburg</option>
+                <option value="bochum">VfL Bochum 1848</option>
+                <option value="bremen">SV Werder Bremen</option>
+                <option value="gladbach">Borussia Mönchengladbach</option>
+                <option value="heidenheim">1. FC Heidenheim 1846</option>
+                <option value="kiel">Holstein Kiel</option>
+              </select>
+            </div>
+          </div>
+          <ul class="reset-list schedule__list-new">
+            <li class="team-descr-results__iteam">
+              <div class="team-descr-results__date">
+                <div class="schedule-date-wrap">
+                  <span class="team-descr-results__day reset-span"> Friday</span
+                  ><span class="team-descr-results__month reset-span"
+                    >10 January</span
+                  >
+                </div>
+                <span class="schedule-time">21:30</span>
+              </div>
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >Borussia Dortmund</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >bvb</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >b04</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/64bedb1d5779e55b556b611a8529d8cd.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >Bayer 04 Leverkusen</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <div class="team-descr-results__date schedule-date">
+                <div class="schedule-date-wrap">
+                  <span class="team-descr-results__day reset-span"
+                    >Saturday </span
+                  ><span class="team-descr-results__month reset-span"
+                    >11 January</span
+                  >
+                </div>
+                <span class="schedule-time">16:30</span>
+              </div>
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >TSG Hoffenheim</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/60c459d5bc6963d1a8d0638ede415c52.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >tsg</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >wob</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/dd6cc951dc4e9b5648f8c7d6e4d08ef5.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >VfL Wolfsburg</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >1. FC Heidenheim 1846</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/dfdb4a19ad03388d67b47432aa09e4aa.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >fch</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >0</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >fcu</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/348ef7caaff8f045a14bac1b7d1419c2.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >1. FC Union Berlin</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >SC Freiburg</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/23db3c4aad75298add03b0906cbbf0d2.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >scf</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >3</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >lsv</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/ac426bcbae54e9da5f2213b9b4d878c6.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >Holstein Kiel</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >1. FSV Mainz 05</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/a89c73f4091e39f5e05f1547de39444c.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >mo5</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >boc</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/bbde1807a6c01de892b9b2b6abb451ed.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >VfL Bochum 1848</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >FC St. Pauli</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/5b7ac0472a0d6e5f8f2b5f2dfc1b091c.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >stp</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >sge</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >3</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/17f07ef3a54b8752a6bac8549ec1c5f9.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >Eintracht Frankfurt</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <div class="team-descr-results__date">
+                <div class="schedule-date-wrap">
+                  <span class="team-descr-results__day reset-span"
+                    >Saturday</span
+                  ><span class="team-descr-results__month reset-span"
+                    >11 January</span
+                  >
+                </div>
+                <span class="schedule-time">19:30</span>
+              </div>
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >Borussia Mönchengladbach</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/68677b791dd658b947a00b6b81f2b7fc.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >bmg</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >fcb</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >5</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/bbb6ee8c99accf21b404f681048d8d2b.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >FC Bayern München</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <div class="team-descr-results__date">
+                <div class="schedule-date-wrap">
+                  <span class="team-descr-results__day reset-span">Sunday</span
+                  ><span class="team-descr-results__month reset-span"
+                    >12 January</span
+                  >
+                </div>
+                <span class="schedule-time">16:30</span>
+              </div>
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >RB Leipzig</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >gbl</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >3</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >svw</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >2</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/c830f3ea1209d75445fb699a1809a229.webp"
+                  />
+                  <span class="team-descr-results__link-team-name"
+                    >SV Werder Bremen</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-results__iteam">
+              <div class="team-descr-results__date">
+                <div class="schedule-date-wrap">
+                  <span class="team-descr-results__day reset-span">Sunday</span
+                  ><span class="team-descr-results__month reset-span"
+                    >12 January</span
+                  >
+                </div>
+                <span class="schedule-time">18:30</span>
+              </div>
+              <a class="reset-link team-descr-results__link schedule__link-new">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >FC Augsburg</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/7e12a2fbfbc3cffd0d0257c316bc0052.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >fca</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >0</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >vfb</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >0</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/assets/images/26e64e469d52126c9be75b872ed3ab08.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >VfB Stuttgart</span
+                  >
+                </div>
+                <div class="schedule-ticket">
+                  <span class="schedule-ticket__text match-center"
+                    >match center</span
+                  >
+                </div>
+              </a>
+            </li>
+          </ul>
+          <a class="reset-link team-descr-table__btn schedule__next-btn"
+            >results match day 14</a
+          >
+          <h4 class="match-day__title">Matchday updates</h4>
+          <ul class="match-day__list reset-list">
+            <li class="news__item">
+              <a class="news__link reset-link"
+                ><img
+                  class="news__link-img"
+                  src="/assets/images/4b5eead7f262f351ca5e03678228a03f.webp"
+                /><span class="news__link-slogan reset-span">BundesLiga</span>
+                <h4 class="news__link-title">
+                  Play Bundesliga Fantasy Manager now!
+                </h4>
+                <p class="news__link-text">
+                  Your chance to assemble your own team of star Bundesliga
+                  players and win exclusive prizes every matchday!
+                </p>
+                <span class="reset-span widget-card__body-date news__date"
+                  >15 november 2024</span
+                >
+              </a>
+            </li>
+            <li class="news__item">
+              <a class="news__link reset-link"
+                ><img
+                  class="news__link-img"
+                  src="/assets/images/d2e5775cdb15f246b947197e7516c62a.webp"
+                /><span class="news__link-slogan reset-span">BundesLiga</span>
+                <h4 class="news__link-title">
+                  Dortmunds three-goal burst overwhelms Wolfsburg
+                </h4>
+                <p class="news__link-text">
+                  Dortmund scored a flurry first-half goals and held on with ten
+                  men to win 3-1 in Wolfsburg.
+                </p>
+                <span class="reset-span widget-card__body-date news__date"
+                  >15 november 2024</span
+                >
+              </a>
+            </li>
+            <li class="news__item">
+              <a class="news__link reset-link"
+                ><img
+                  class="news__link-img"
+                  src="/assets/images/1560017e6d32fde3a6c7220c445810a7.webp"
+                /><span class="news__link-slogan reset-span">BundesLiga</span>
+                <h4 class="news__link-title">
+                  Dortmunds event-filled year to remember
+                </h4>
+                <p class="news__link-text">
+                  A 2024 of fond farewells, an epic Champions League final run
+                  and the return of old friends made it...
+                </p>
+                <span class="reset-span widget-card__body-date news__date"
+                  >15 november 2024</span
+                >
+              </a>
+            </li>
+            <li class="news__item">
+              <a class="news__link reset-link"
+                ><img
+                  class="news__link-img"
+                  src="/assets/images/56b3c4f5c6abb6b3274ea837761b00e8.webp"
+                /><span class="news__link-slogan reset-span">BundesLiga</span>
+                <h4 class="news__link-title">
+                  2024/25 DFB Cup: Results and fixtures
+                </h4>
+                <p class="news__link-text">
+                  Holders Bayer Leverkusen face a derby with Cologne after
+                  knocking out Bayern Munich, while RB Leipzig...
+                </p>
+                <span class="reset-span widget-card__body-date news__date"
+                  >15 november 2024</span
+                >
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-partner">
+        <div class="container">
+          <div
+            class="splide"
+            id="partnres-slider"
+            aria-label="partners-slider"
+            data-partners-slider
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/65886f7b698a675db3ecdca88d78f71f.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/62b5ed4222e249bfeb3c370f95f792c9.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/58d54a685ff9a121516aaf2034887c34.webp"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container">
+          <div class="footer__main-wrap">
+            <a class="footer__logo" href="/"
+              ><img
+                class="footer__logo-img"
+                src="/assets/images/logo.webp" /></a
+            ><span class="footer__text"
+              >© 2024 DFL Deutsche Fußball Liga GmbH</span
+            >
+            <div class="footer__box">
+              <ul class="footer__menu">
+                <li class="footer__item">
+                  <a href="/contacts" class="footer__link" href="#">contacts</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/news" class="footer__link" href="#">media</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/privacy" class="footer__link" href="#">Privacy</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

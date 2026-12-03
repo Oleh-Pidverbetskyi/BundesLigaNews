@@ -1,0 +1,1733 @@
+<!doctype html>
+<html lang="gu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Club</title>
+    <meta name="description" content="Main" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="index" />
+    <link rel="icon" type="image/webp" href="/assets/images/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_right_alt,clock_loader_40"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script type="module" src="/assets/scripts/main.js"></script>
+  </head>
+
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top__inner">
+            <ul class="header-top__menu">
+              <li class="header-top__menu-item">
+                <a href="/contacts" class="header-top__menu-link">Contacts</a>
+              </li>
+              <li class="header-top__menu-item header-top-menu-link--bord">
+                <a href="/contacts" class="header-top__menu-link">Media Area</a>
+              </li>
+              <li class="header-top__menu-item">
+                <a
+                  href="#partners"
+                  class="header-top__menu-link header-top-menu-link--bord"
+                  >Partners</a
+                >
+              </li>
+            </ul>
+            <ul class="header-top-list">
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">Broadcaster</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link"> Common Ground </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">DFL</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none">
+                  <img
+                    class="header-top-list__link-img"
+                    src="/assets/images/logo.webp"
+                    alt="BundesLiga App"
+                  />
+                  <span class="header-top-list__link-text">Bundesliga App</span>
+                </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none"
+                  ><img
+                    class="header-top-list__link-img"
+                    src="/assets/images/logo.webp"
+                  /><span class="header-top-list__link-text"
+                    >fantasy manager</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navigation">
+        <div class="container">
+          <div class="navigation__inner">
+            <a href="/" class="logo">
+              <img
+                class="logo__img"
+                src="/assets/images/logo.webp"
+                alt="main logo"
+              />
+            </a>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/">home</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/news">news</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/schedule">schedule</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/results">results</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/standings">Standings</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/reviews">reviews</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/videos">Videos</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/post">post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/video-post">video post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/clubs">Clubs</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/club">Club</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/player">player</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/contacts">Contacts</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navigation__list navigation-mobile">
+          <li class="navigation__item">
+            <a class="navigation__link" href="/"> home </a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/news">news</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/schedule">schedule</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/results">results</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/standings">standings</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/reviews">Reviews</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/videos">Videos</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/post">post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/video-post">video post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/clubs">Clubs</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/club">Club</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/player">player</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/contacts">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main">
+      <div class="team-header">
+        <div class="container">
+          <nav aria-label="breadcrumb">
+            <ul class="breadcrumbs" data-breadcrumbs-current>
+              <li class="breadcrumbs__item">
+                <a href="/" class="breadcrumbs__link">Home</a>
+                <span class="material-symbols-outlined"> arrow_right_alt </span>
+              </li>
+              <li class="breadcrumbs__item" aria-current="page"></li>
+            </ul>
+          </nav>
+          <div class="team-header__wrap">
+            <img
+              class="team-header__logo"
+              src="/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+            />
+            <div class="team-header__logo-text-box">
+              <h4 class="team-header__logo-title">Borussia Dortmund</h4>
+              <div class="team-header__logo-arena-wrap">
+                <img
+                  class="team-header__logo-arena-img"
+                  src="/assets/images/250e3c7f575a15be72a6e544980f891c.webp"
+                /><span class="team-header__logo-arena-text"
+                  >SIGNAL IDUNA PARK</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="team-header-social">
+          <div class="container">
+            <div class="team-header-social__wrap">
+              <ul class="team-header-social__list">
+                <li class="team-header-social__item">
+                  <a class="team-header-social__link"
+                    ><img
+                      class="team-header-social__link-img"
+                      src="/assets/images/b17911f745016456f670dc30c524f339.webp"
+                  /></a>
+                </li>
+                <li class="team-header-social__item">
+                  <a class="team-header-social__link"
+                    ><img
+                      class="team-header-social__link-img"
+                      src="/assets/images/f5b2f466ad723c77bfb38deb77c15790.webp"
+                  /></a>
+                </li>
+                <li class="team-header-social__item">
+                  <a class="team-header-social__link"
+                    ><img
+                      class="team-header-social__link-img"
+                      src="/assets/images/7db6cdaa1f2432a1dfeee2735862bf83.webp"
+                  /></a>
+                </li>
+              </ul>
+              <ul class="team-header-social__btns">
+                <li class="team-header-social__btns-item">
+                  <a class="team-header-social__btn"
+                    ><img
+                      class="team-header-social__btn-img"
+                      src="/assets/images/cfcb3920ca276e998a93bed48bb697c7.webp"
+                    /><span class="team-header-social__btn-text">Club</span></a
+                  >
+                </li>
+                <li class="team-header-social__btns-item">
+                  <a class="team-header-social__btn"
+                    ><img
+                      class="team-header-social__btn-img"
+                      src="/assets/images/cfcb3920ca276e998a93bed48bb697c7.webp"
+                    /><span class="team-header-social__btn-text"
+                      >Tickets</span
+                    ></a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="team-menu">
+        <div class="container">
+          <ul class="team-menu__list">
+            <li class="team-menu__item">
+              <a href="#squad" class="team-menu__link">Squad</a>
+            </li>
+            <li class="team-menu__item">
+              <a href="#squad-table" class="team-menu__link">Table</a>
+            </li>
+            <li class="team-menu__item">
+              <a href="#squad-results" class="team-menu__link"
+                >Fixtures and Results</a
+              >
+            </li>
+            <li class="team-menu__item">
+              <a href="#squad-stat" class="team-menu__link">Stats</a>
+            </li>
+            <li class="team-menu__item">
+              <a href="#squad-profile" class="team-menu__link">Profile</a>
+            </li>
+            <li class="team-menu__item">
+              <a href="#team-history" class="team-menu__link">History</a>
+            </li>
+            <li class="team-menu__item">
+              <a href="#team-trophy" class="team-menu__link">trophy</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="team-descr">
+        <div class="container">
+          <div id="squad" class="team-descr-squad">
+            <h2 class="team-descr-squad__title">Borussia Dortmund Squad</h2>
+            <h5 class="team-descr-squad__role">Goalkeeper</h5>
+            <ul class="team-descr-squad__list">
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/0669fc16b13809f5fd89ad90c607b6cb.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">1</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Gregor</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Kobel</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/6be859f0165aa5208e1069d1e42f6d28.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/dce0b458fd948244af16a78fd667c2ef.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">1</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Marcel</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Lotka</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/eb905bcbad063a2741a526c43247fe78.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">33</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname"
+                      >Alexander</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Meyer</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+            </ul>
+            <h5 class="team-descr-squad__role">Defender</h5>
+            <ul class="team-descr-squad__list">
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/2f487a9ef845c2eeea4649d80c3075e6.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">2</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Yan</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Couto</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/0bb10875c5c98fff975ce70f61c8db81.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/15949f8c7bab828b9dd39aa573cb5ee7.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">3</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Waldemar</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Anton</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/b42028af09deb4a96ff697cfd30c3143.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">4</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Nico</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Schlotterbeck</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/16bde7afac485336c072ab7d2f2fb067.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">5</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Ramy</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Bensebaini</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/2696c895e94bf0df9c04130878f8423c.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/1f649a889802f3e04f8e9384bba251e7.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">25</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Niklas</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Süle</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/21f4f614b2862a869972807b088cbf19.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">26</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Julian</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Ryerson</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/7c1106cf92a73807546cf39201efff7e.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/101020fffe69a66a69f9a0b14b6f5280.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">39</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Filippo</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Mane</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/ec68035bd51a8c81d5e37747f938f518.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/ce60ee312cf5f530c68c9e7f75840d06.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">42</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Almugera</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Kabar</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/4be719142a124ad493df601be335209c.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">45</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Tyler</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Meiser</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/4f244a95c24312823346338739f4fc24.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">49</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Yannik</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Lührs</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+            </ul>
+            <h5 class="team-descr-squad__role">Midfielder</h5>
+            <ul class="team-descr-squad__list">
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/45a78ebecc710f0a5f4047142a0dd015.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">7</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Giovanni</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Reyna</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/0bb10875c5c98fff975ce70f61c8db81.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/b4f34f8d5d5ecab56313bf8d14a9a71e.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">8</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Felix</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Nmecha</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/40296b7959454e15873e1f930b928b38.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">10</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Julian</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Brandt</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/b5767c48c33a3a62d47d524e0c4941fa.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">1</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Emre</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Can</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/3675a84db92d98fbccfcede150c60d5c.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">32</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Jordi</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Paulina</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/3365720483fab9f0da50c2d04358240e.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/ad01c03670a2301d5b4ea2d3659aeaeb.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">20</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Marcel</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Sabitzer</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/953b80ad7fa88c7c4e7bb3a3549b0163.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/2297e9f594966708d1775dacb3b9f3bd.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">40</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Nikklas</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Jessen</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/faca0cd79ffe57a3f8a88303d2431763.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">46</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Ayman</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Azhil</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+            </ul>
+            <h5 class="team-descr-squad__role">Striker</h5>
+            <ul class="team-descr-squad__list">
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/dfe562dc8a2024b56808cb3f1ba1f1a4.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">9</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Serhou</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Guirassy</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/1d28d77930b8e857a70714ddbc0a2be4.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/c640fbbe3fd85e1fa2e89d69f4bfd7ce.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">14</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname"
+                      >Maximilian</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Beier</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/60fd86ffd12ac5b0c0ac33865ba2a9d0.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">16</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Julien</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Duranville</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/2e10c67aba5b33cec82cd79f862a898b.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item">
+                <a class="team-descr-squad__link" href="#">
+                  <div class="team-descr-squad__link-img-wrap">
+                    <img
+                      class="team-descr-squad__link-img"
+                      src="/assets/images/3d40a4297998b0d4b143b90227e970d9.webp"
+                    />
+                  </div>
+                  <div class="team-descr-squad__link-number">21</div>
+                  <div class="team-descr-squad__link-name">
+                    <span class="team-descr-squad__link-nickname">Donyell</span
+                    ><span class="team-descr-squad__link-nickname-bold"
+                      >Malen</span
+                    >
+                  </div>
+                  <div class="team-descr-squad__link-flag">
+                    <img
+                      class="team-descr-squad__link-flag-img"
+                      src="/assets/images/3365720483fab9f0da50c2d04358240e.webp"
+                    />
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-squad__item"></li>
+            </ul>
+          </div>
+          <div class="team-descr-table" id="squad-table">
+            <h2 class="team-descr-squad__title">Borussia Dortmund Table</h2>
+            <ul class="team-descr-table__list">
+              <li class="team-descr-table__item team-descr-table__head">
+                <div class="team-descr-table__place"></div>
+                <div class="team-descr-table__team"></div>
+                <div class="team-descr-table__matches">Matches</div>
+                <div class="team-descr-table__indicator">w</div>
+                <div class="team-descr-table__indicator">d</div>
+                <div class="team-descr-table__indicator">l</div>
+                <div class="team-descr-table__goals">Goals</div>
+                <div class="team-descr-table__indicator">+/-</div>
+                <div class="team-descr-table__points">Points</div>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__link" href="#">
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">3</span
+                    ><img
+                      class="team-descr-table__place-img"
+                      src="/assets/images/c61a43ad613af7ec6a11a16143621530.webp"
+                    />
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                    /><span class="team-desct-table__team-name"
+                      >RB Leipzig</span
+                    >
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">6</div>
+                  <div class="team-descr-table__indicator">3</div>
+                  <div class="team-descr-table__indicator">2</div>
+                  <div class="team-descr-table__goals">28:19</div>
+                  <div class="team-descr-table__indicator indicator-green">
+                    +9
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    21
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__link" href="#">
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">4</span>
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/c38c61f14ed030b26c941b8aeffc3a7f.webp"
+                    /><span class="team-desct-table__team-name"
+                      >Bayer 04 Leverkusen</span
+                    >
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__indicator">3</div>
+                  <div class="team-descr-table__goals">25:23</div>
+                  <div class="indicator-green team-descr-table__indicator">
+                    +8
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    20
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a
+                  class="team-descr-table__link team-descr-table__link--active"
+                  href="#"
+                >
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">5</span
+                    ><img
+                      class="team-descr-table__place-img"
+                      src="/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                    />
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                    /><span class="team-desct-table__team-name"
+                      >Borussia Dortmund</span
+                    >
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__indicator">3</div>
+                  <div class="team-descr-table__goals">18:15</div>
+                  <div class="team-descr-table__indicator indicator-green">
+                    +3
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    19
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__link" href="#">
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">6</span
+                    ><img
+                      class="team-descr-table__place-img"
+                      src="/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                    />
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/9667a71ebedf1fe00abb015c57c3995e.webp"
+                    /><span class="team-desct-table__team-name"
+                      >Borussia Mönchengladbach</span
+                    >
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">3</div>
+                  <div class="team-descr-table__indicator">6</div>
+                  <div class="team-descr-table__indicator">2</div>
+                  <div class="team-descr-table__goals">17:10</div>
+                  <div class="team-descr-table__indicator indicator-green">
+                    +6
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    17
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__link" href="#">
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">7</span
+                    ><img
+                      class="team-descr-table__place-img"
+                      src="/assets/images/c61a43ad613af7ec6a11a16143621530.webp"
+                    />
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/23db3c4aad75298add03b0906cbbf0d2.webp"
+                    /><span class="team-desct-table__team-name">Freiburg</span>
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">3</div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__indicator">4</div>
+                  <div class="team-descr-table__goals">18:20</div>
+                  <div class="team-descr-table__indicator indicator-red">
+                    -2
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    17
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__link" href="#">
+                  <div class="team-descr-table__place">
+                    <span class="team-descr-table__place-text">8</span
+                    ><img
+                      class="team-descr-table__place-img"
+                      src="/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                    />
+                  </div>
+                  <div class="team-descr-table__team">
+                    <img
+                      class="team-descr-table__team-logo"
+                      src="/assets/images/a89c73f4091e39f5e05f1547de39444c.webp"
+                    /><span class="team-desct-table__team-name"
+                      >FSV Mainz 05</span
+                    >
+                  </div>
+                  <div
+                    class="team-descr-table__matches team-descr-table__matches-color"
+                  >
+                    11
+                  </div>
+                  <div class="team-descr-table__indicator">2</div>
+                  <div class="team-descr-table__indicator">8</div>
+                  <div class="team-descr-table__indicator">1</div>
+                  <div class="team-descr-table__goals">10:9</div>
+                  <div class="team-descr-table__indicator indicator-green">
+                    +2
+                  </div>
+                  <div
+                    class="team-descr-table__points team-descr-table__points-color"
+                  >
+                    16
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a href="/standings" class="team-descr-table__btn"
+                  >View full table</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="team-descr-results" id="squad-results">
+            <h2 class="team-descr-squad__title">
+              Borussia Dortmund Fixtures and Results
+            </h2>
+            <ul class="team-descr-results__list">
+              <li class="team-descr-results__iteam">
+                <div class="team-descr-results__date">
+                  <span class="team-descr-results__day"> Saturday </span
+                  ><span class="team-descr-results__month">2 November</span>
+                </div>
+                <a class="team-descr-results__link">
+                  <div
+                    class="team-descr-results__link-team team-descr-results__link-team-end"
+                  >
+                    <span class="team-descr-results__link-team-name"
+                      >Borussia Dortmund</span
+                    ><img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                    />
+                  </div>
+                  <div class="team-descr-results__link-score">
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >bvb</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >3</span
+                      >
+                    </div>
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >rbl</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >1</span
+                      >
+                    </div>
+                  </div>
+                  <div class="team-descr-results__link-team">
+                    <img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                    /><span class="team-descr-results__link-team-name"
+                      >RB Leipzig</span
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-results__iteam">
+                <div class="team-descr-results__date">
+                  <span class="team-descr-results__day"> Saturday </span
+                  ><span class="team-descr-results__month">9 November</span>
+                </div>
+                <a class="team-descr-results__link">
+                  <div
+                    class="team-descr-results__link-team team-descr-results__link-team-end"
+                  >
+                    <span class="team-descr-results__link-team-name"
+                      >FSV Mainz 05</span
+                    ><img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/a89c73f4091e39f5e05f1547de39444c.webp"
+                    />
+                  </div>
+                  <div class="team-descr-results__link-score">
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >m05</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >3</span
+                      >
+                    </div>
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >bvb</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >1</span
+                      >
+                    </div>
+                  </div>
+                  <div class="team-descr-results__link-team">
+                    <img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                    /><span class="team-descr-results__link-team-name"
+                      >Borussia Dortmund</span
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-results__iteam">
+                <div class="team-descr-results__date">
+                  <span class="team-descr-results__day"> Saturday </span
+                  ><span class="team-descr-results__month">16 November</span>
+                </div>
+                <a class="team-descr-results__link">
+                  <div
+                    class="team-descr-results__link-team team-descr-results__link-team-end"
+                  >
+                    <span class="team-descr-results__link-team-name"
+                      >Borussia Dortmund</span
+                    ><img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                    />
+                  </div>
+                  <div class="team-descr-results__link-score">
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >bvb</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >3</span
+                      >
+                    </div>
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >scf</span
+                      ><span class="team-descr-results__link-score-item-number"
+                        >0</span
+                      >
+                    </div>
+                  </div>
+                  <div class="team-descr-results__link-team">
+                    <img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/23db3c4aad75298add03b0906cbbf0d2.webp"
+                    /><span class="team-descr-results__link-team-name"
+                      >SC Freiburg</span
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-results__iteam">
+                <div class="team-descr-results__date">
+                  <span class="team-descr-results__day"> Saturday </span
+                  ><span class="team-descr-results__month">23 November</span>
+                </div>
+                <a class="team-descr-results__link">
+                  <div
+                    class="team-descr-results__link-team team-descr-results__link-team-end"
+                  >
+                    <span class="team-descr-results__link-team-name"
+                      >Bayern Leverkuzen</span
+                    ><img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/64bedb1d5779e55b556b611a8529d8cd.webp"
+                    />
+                  </div>
+                  <div class="team-descr-results__link-score">
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >bvb</span
+                      ><span
+                        class="team-descr-results__link-score-item-number"
+                      ></span>
+                    </div>
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >scf</span
+                      ><span
+                        class="team-descr-results__link-score-item-number"
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="team-descr-results__link-team">
+                    <img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                    /><span class="team-descr-results__link-team-name"
+                      >Borussia Dortmund</span
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-results__iteam">
+                <div class="team-descr-results__date">
+                  <span class="team-descr-results__day"> Saturday </span
+                  ><span class="team-descr-results__month">30 November</span>
+                </div>
+                <a class="team-descr-results__link">
+                  <div
+                    class="team-descr-results__link-team team-descr-results__link-team-end"
+                  >
+                    <span class="team-descr-results__link-team-name"
+                      >Borussia Mönchengladbach</span
+                    ><img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/9667a71ebedf1fe00abb015c57c3995e.webp"
+                    />
+                  </div>
+                  <div class="team-descr-results__link-score">
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >bvb</span
+                      ><span
+                        class="team-descr-results__link-score-item-number"
+                      ></span>
+                    </div>
+                    <div class="team-descr-results__link-score-item">
+                      <span class="team-descr-results__link-score-item-text"
+                        >scf</span
+                      ><span
+                        class="team-descr-results__link-score-item-number"
+                      ></span>
+                    </div>
+                  </div>
+                  <div class="team-descr-results__link-team">
+                    <img
+                      class="team-descr-results__link-team-logo"
+                      src="/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                    /><span class="team-descr-results__link-team-name"
+                      >Borussia Dortmund</span
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="team-descr-table__item">
+                <a class="team-descr-table__btn">All fixtures</a>
+              </li>
+            </ul>
+          </div>
+          <div class="team-descr-stat" id="squad-stat">
+            <h2 class="team-descr-squad__title">Borussia Dortmund Table</h2>
+            <h4 class="team-descr-stats__subtitle">Season stats 2024/2025</h4>
+            <ul class="team-descr-stats__list">
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text"> Possession (%) </span
+                ><span class="team-descr-stats__item-number">60</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Cards</span
+                ><span class="team-descr-stats__item-number">27</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Yellow cards</span
+                ><span class="team-descr-stats__item-number">24</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text"
+                  >Crosses from open play</span
+                ><span class="team-descr-stats__item-number">119</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text"
+                  >Distance covered (km)</span
+                ><span class="team-descr-stats__item-number">1259.6</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Fouls committed</span
+                ><span class="team-descr-stats__item-number">110</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Goals</span
+                ><span class="team-descr-stats__item-number">22</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Intensive runs</span
+                ><span class="team-descr-stats__item-number">7703</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Own goals</span
+                ><span class="team-descr-stats__item-number">0</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text"
+                  >Successful passes (%)</span
+                ><span class="team-descr-stats__item-number">89.1</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Penalties</span
+                ><span class="team-descr-stats__item-number">3</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Penalties scored</span
+                ><span class="team-descr-stats__item-number">3</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Shots</span
+                ><span class="team-descr-stats__item-number">153</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text"
+                  >Shots against post and bar</span
+                ><span class="team-descr-stats__item-number">1</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Sprints</span
+                ><span class="team-descr-stats__item-number">2486</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Aerial duels won</span
+                ><span class="team-descr-stats__item-number">164</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text">Duels won</span
+                ><span class="team-descr-stats__item-number">916</span>
+              </li>
+            </ul>
+            <h2 class="team-descr-squad__title"></h2>
+          </div>
+        </div>
+        <div class="team-descr-profile" id="squad-profile">
+          <div class="container">
+            <h2 class="team-descr-squad__title">Profile</h2>
+            <div class="team-descr-profile-inner">
+              <div class="team-descr-profile__left-block">
+                <img
+                  class="team-descr-profile__img"
+                  src="/assets/images/76e9b1e2ca996e045c495b8f3361be02.webp"
+                />
+                <div class="stadiumm-info">
+                  <div class="stadiumm-info__box">
+                    <img
+                      class="stadiumm-info__img"
+                      src="/assets/images/250e3c7f575a15be72a6e544980f891c.webp"
+                    />
+                    <div class="stadiumm-info__text-wrap">
+                      <span class="stadiumm-info__text">Stadium</span
+                      ><span class="stadiumm-info__name"
+                        >SIGNAL IDUNA PARK</span
+                      >
+                    </div>
+                  </div>
+                  <div class="stadiumm-info__box">
+                    <div class="stadiumm-info__text-wrap">
+                      <span class="stadiumm-info__text">Capacity</span
+                      ><span class="stadiumm-info__name">81 365</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="team-descr-profile__right-block">
+                <ul class="team-descr-profile__list">
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Full name</span
+                    ><span class="team-descr-profile__item-description"
+                      >Borussia Dortmund
+                    </span>
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Founded</span
+                    ><span class="team-descr-profile__item-description"
+                      >1909</span
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text"
+                      >Club colors</span
+                    >
+                    <div class="club-color">
+                      <div class="club-color__item club-color-yellow"></div>
+                      <div class="club-color__item club-color-black"></div>
+                    </div>
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Street </span
+                    ><span class="team-descr-profile__item-description"
+                      >Rheinlanddamm 207-209</span
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">City</span
+                    ><span class="team-descr-profile__item-description"
+                      >44137 Dortmund</span
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Directions</span
+                    ><a class="team-descr-profile__link" href="#"
+                      >Open with maps</a
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Phone</span
+                    ><span class="team-descr-profile__item-description"
+                      >0231-90200</span
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Fax</span
+                    ><span class="team-descr-profile__item-description"
+                      >0231-90204105</span
+                    >
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Website</span
+                    ><a class="team-descr-profile__link" href="#">www.bvb.de</a>
+                  </li>
+                  <li class="team-descr-profile__item">
+                    <span class="team-descr-profile__item-text">Email</span
+                    ><span class="team-descr-profile__item-description"
+                      >service@bvb.de</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="team-descr-profile" id="team-history">
+          <div class="container">
+            <h2 class="team-descr-squad__title">History</h2>
+            <p class="team-history__text">
+              Borussia Dortmund, commonly referred to as BVB (Ballspielverein
+              Borussia 09 e.V. Dortmund), is a professional football club based
+              in Dortmund, Germany. Founded in 1909, the club has a rich history
+              and is one of the most successful and popular football teams in
+              Germany and Europe. Borussia Dortmund has won numerous domestic
+              and international titles, including multiple Bundesliga
+              championships, DFB-Pokal trophies, and the UEFA Champions League.
+              The club is known for its passionate fan base, vibrant yellow and
+              black colors, and its iconic home stadium, Signal Iduna Park
+              (formerly known as Westfalenstadion), which is one of the largest
+              football stadiums in Europe.
+            </p>
+            <p class="team-history__text">
+              Over the years, Borussia Dortmund has been home to many legendary
+              players and coaches, contributing to its reputation as a
+              powerhouse in German football. The club is also recognized for its
+              commitment to youth development and has produced several talented
+              players who have gone on to achieve success at both the club and
+              international levels. Borussia Dortmund's rivalry with FC Schalke
+              04, known as the Revierderby, is one of the most intense and
+              fiercely contested rivalries in German football, adding to the
+              club's rich history and tradition.
+            </p>
+            <p class="team-history__text">
+              In recent years, Borussia Dortmund has continued to compete at the
+              highest level, consistently challenging for titles and
+              participating in European competitions. The club's style of play,
+              characterized by attacking football and a strong emphasis on
+              teamwork, has earned it admiration from fans and football
+              enthusiasts worldwide. With a storied past and a bright future,
+              Borussia Dortmund remains a prominent figure in the world of
+              football.
+            </p>
+          </div>
+        </div>
+        <div class="team-descr-profile" id="team-trophy">
+          <div class="container">
+            <h2 class="team-descr-squad__title">trophies</h2>
+            <div class="cup" data-cups-slider>
+              <section id="cups-slider" class="splide" aria-label="cups slider">
+                <div class="splide__arrows">
+                  <button
+                    class="splide__arrow splide__arrow--prev slider-btn slider-btn-prev"
+                  >
+                    <span
+                      class="material-icons-outlined chevron_left slider-btn-icon"
+                    >
+                      chevron_left
+                    </span>
+                  </button>
+                  <button
+                    class="splide__arrow splide__arrow--next slider-btn slider-btn-next"
+                  >
+                    <span
+                      class="material-icons-outlined chevron_right slider-btn-icon"
+                    >
+                      chevron_right
+                    </span>
+                  </button>
+                </div>
+                <div class="splide__track">
+                  <ul class="splide__list">
+                    <li class="splide__slide">
+                      <a class="cup__link"
+                        ><img
+                          class="cup__link-img"
+                          src="/assets/images/4fd5d8bec2823fe5e3e3d8d5f1699064.webp"
+                        /><span class="cup__link-text">season 2024-25</span>
+                        <h6 class="cup__link-title">euro super cup</h6>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="cup__link"
+                        ><img
+                          class="cup__link-img"
+                          src="/assets/images/4f38030ce67de81f10aaf383442f619b.webp"
+                        /><span class="cup__link-text">season 2024-25</span>
+                        <h6 class="cup__link-title">national cup</h6>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="cup__link"
+                        ><img
+                          class="cup__link-img"
+                          src="/assets/images/01665a9f3ab6d60586e681e2226e249e.webp"
+                        /><span class="cup__link-text">season 2024-25</span>
+                        <h6 class="cup__link-title">chempion league</h6>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="cup__link"
+                        ><img
+                          class="cup__link-img"
+                          src="/assets/images/72a7ff5a63bb19d10bd71f2576439f63.webp"
+                        /><span class="cup__link-text">season 2024-25</span>
+                        <h6 class="cup__link-title">international cup</h6>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="cup__link"
+                        ><img
+                          class="cup__link-img"
+                          src="/assets/images/32aa4d9667d8d9527ffdad3d64d4690a.webp"
+                        /><span class="cup__link-text">season 2025-26</span>
+                        <h6 class="cup__link-title">world cup</h6>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-partner">
+        <div class="container">
+          <div
+            class="splide"
+            id="partnres-slider"
+            aria-label="partners-slider"
+            data-partners-slider
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/65886f7b698a675db3ecdca88d78f71f.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/62b5ed4222e249bfeb3c370f95f792c9.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/58d54a685ff9a121516aaf2034887c34.webp"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container">
+          <div class="footer__main-wrap">
+            <a class="footer__logo" href="/"
+              ><img
+                class="footer__logo-img"
+                src="/assets/images/logo.webp" /></a
+            ><span class="footer__text"
+              >© 2024 DFL Deutsche Fußball Liga GmbH</span
+            >
+            <div class="footer__box">
+              <ul class="footer__menu">
+                <li class="footer__item">
+                  <a href="/contacts" class="footer__link" href="#">contacts</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/news" class="footer__link" href="#">media</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/privacy" class="footer__link" href="#">Privacy</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

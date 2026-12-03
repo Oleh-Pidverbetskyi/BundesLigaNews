@@ -1,0 +1,113 @@
+#competition-slider .splide__arrow {
+  top: 15%;
+
+  @include respond-to(tablet) {
+    top: 55%;
+  }
+  @include respond-to(xs) {
+    top: 15%;
+  }
+}
+
+.competition {
+  padding-bottom: 40px;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-top: 20px;
+  background: #191e24;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &__title-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__title-link {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+  }
+
+  &__title-link-img {
+    aspect-ratio: 1 / 1;
+    width: 30px;
+    object-fit: cover;
+  }
+
+  &__title-link-text {
+    @include clamp(font-size, 18px, 28px, 360px, 1600px);
+    text-transform: uppercase;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+  }
+
+  &__title {
+    font-size: 28px;
+    color: rgb(200, 182, 127);
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  &__title-small {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: rgb(255, 255, 255);
+  }
+
+  &__text-box {
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  &__team-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__team-wrap {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+  }
+
+  &__team-logo {
+    aspect-ratio: 1 / 1;
+    width: 150px;
+    object-fit: cover;
+
+    @include respond-to(xm) {
+      width: 120px;
+    }
+    @include respond-to(tablet) {
+      width: 150px;
+    }
+    @include respond-to(sm) {
+      width: 120px;
+    }
+  }
+
+  &__team-name {
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    text-align: center;
+    @include link-hover;
+    @include line-clamp(1);
+  }
+
+  &__team-vs {
+    font-size: 22px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+  }
+}

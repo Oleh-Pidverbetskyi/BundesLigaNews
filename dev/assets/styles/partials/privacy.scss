@@ -1,0 +1,79 @@
+/* Privacy base */
+.privacy {
+  padding: 40px 0 60px;
+}
+.privacy__card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+  padding: 28px;
+}
+.privacy__lead {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgb(0, 0, 27);
+  margin-bottom: 18px;
+}
+.post-caption__subtitle {
+  margin-top: 8px;
+  color: #fff;
+  font-size: 14px;
+}
+
+.privacy__accordion .accordion-button {
+  font-weight: 700;
+  color: rgb(0, 0, 27);
+  padding: 14px 16px;
+  border-radius: 10px;
+}
+.privacy__accordion .accordion-button:not(.collapsed) {
+  background: rgba(0, 87, 184, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(0, 87, 184, 0.25);
+  color: rgb(0, 0, 27);
+}
+.privacy__accordion .accordion-item {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.privacy__accordion .accordion-body {
+  color: rgb(0, 0, 27);
+  line-height: 1.6;
+}
+
+.privacy__form-wrap {
+  margin-top: 28px;
+}
+.privacy__note {
+  font-size: 13px;
+  color: rgba(0, 0, 27, 0.7);
+  margin-top: 10px;
+}
+
+.privacy__accordion .accordion-button:focus {
+  box-shadow: 0 0 0 2px rgba(0, 87, 184, 0.4);
+  outline: none;
+}
+
+.privacy__accordion .accordion-item {
+  border: 1px solid #eee !important;
+  border-radius: 12px !important;
+}
+
+.privacy__accordion .accordion-item:first-of-type,
+.privacy__accordion .accordion-item:first-of-type .accordion-button {
+  border-top: 1px solid #eee;
+}
+
+.privacy__accordion .accordion-item:last-of-type,
+.privacy__accordion .accordion-item:last-of-type .accordion-button {
+  border-bottom: 1px solid #eee;
+}
+
+@media (max-width: 576px) {
+  .privacy__card {
+    padding: 16px;
+  }
+}

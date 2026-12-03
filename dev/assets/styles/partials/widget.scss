@@ -1,0 +1,143 @@
+.widget {
+  &-head {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 16px;
+
+    @include respond-to(sm) {
+      height: 40px;
+    }
+  }
+
+  &-head-z-index {
+    position: relative;
+    z-index: 5;
+  }
+
+  &-head__title {
+    padding-left: 20px;
+    color: rgb(8, 48, 94);
+    margin-top: 5px;
+  }
+
+  &-head__title-link {
+    color: rgb(25, 30, 36);
+    font-weight: 400;
+    text-transform: uppercase;
+    @include clamp(font-size, 18px, 28px, 360px, 1600px);
+
+    &:hover {
+      color: #ff404a;
+    }
+  }
+
+  &-arrow {
+    background: #ff404a;
+    height: 60px;
+    width: 50px;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    padding-top: 5px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-left: 0;
+    color: rgb(255, 255, 255);
+    transition: all 0.5s ease-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+
+    &::before {
+      background: inherit;
+      content: "";
+      display: block;
+      width: 100%;
+      position: absolute;
+      top: 0;
+      left: -28px;
+      transform: skew(-35deg, 0deg);
+      height: 100%;
+      z-index: -1;
+
+      @include respond-to(sm) {
+        left: -15px;
+      }
+    }
+
+    &:hover {
+      background: #191e24;
+    }
+
+    @include respond-to(sm) {
+      height: 40px;
+      width: 40px;
+      padding-right: 0;
+    }
+  }
+
+  &-arrow__link {
+    position: relative;
+  }
+
+  &-body {
+    padding: 0 12px;
+  }
+
+  &-card {
+    margin-bottom: 16px;
+    color: #000;
+    margin-bottom: 8px;
+
+    &:hover {
+      color: #ff404a;
+    }
+  }
+
+  &-card__img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  &-card__body {
+    padding: 12px 0;
+  }
+
+  &-card__body-title {
+    @include clamp(font-size, 18px, 25px, 360px, 1600px);
+    margin-bottom: 8;
+  }
+
+  &-card__body-date {
+    color: rgb(116, 129, 135);
+    font-size: 13px;
+    font-style: italic;
+    margin-top: auto;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  &__link {
+    opacity: 0.8;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+
+  &__link-img {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    object-fit: cover;
+  }
+}

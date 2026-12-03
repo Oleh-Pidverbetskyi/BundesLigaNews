@@ -1,0 +1,26 @@
+.federation {
+  padding-bottom: 60px;
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 24px;
+
+    @include respond-to(tablet) {
+      grid-gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+  }
+
+  &__arrow {
+    background: #191e24;
+    color: rgb(255, 255, 255);
+  }
+  &__title {
+    color: rgb(255, 255, 255);
+    max-width: 85%;
+    padding-left: 10px;
+  }
+  &__title:hover {
+    text-decoration: none;
+  }
+}

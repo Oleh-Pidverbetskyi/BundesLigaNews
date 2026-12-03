@@ -1,0 +1,41 @@
+.main-arrow {
+  background: #191e24;
+
+  &:hover {
+    background: #ff404a;
+  }
+  &::before {
+    height: 60px;
+
+    @include respond-to(sm) {
+      height: 40px;
+    }
+  }
+}
+
+.arrow {
+  background: #ff404a;
+  width: 40px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  transition: all 0.5s ease-out;
+  cursor: pointer;
+  height: 100%;
+}
+.arrow:hover {
+  background: #a59365;
+}
+.arrow::before {
+  background: inherit;
+  width: 70px;
+  transform: skew(35deg, 0deg);
+  content: "";
+  display: block;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  right: 10px;
+}

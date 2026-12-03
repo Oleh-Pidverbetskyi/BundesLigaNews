@@ -1,0 +1,40 @@
+.post {
+  &__right-block {
+    @include respond-to(md) {
+      display: none;
+    }
+  }
+
+  &__wrap {
+    display: grid;
+    @include respond-to(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    color: rgb(25, 30, 36);
+    @include clamp(font-size, 24px, 42px, 360px, 1600px);
+  }
+
+  &__subtitle {
+    @include clamp(font-size, 18px, 20px, 360px, 1600px);
+    font-size: 20px;
+    font-style: italic;
+    color: rgb(116, 129, 135);
+    margin-bottom: 12px;
+  }
+
+  &__img-wrap {
+    position: relative;
+  }
+
+  &__img {
+    max-width: 100%;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}

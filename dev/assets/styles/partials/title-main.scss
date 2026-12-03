@@ -1,0 +1,12 @@
+.title-main {
+  border-bottom: 2px solid #191e24;
+
+  &__caption {
+    padding-left: 0;
+    @include clamp(font-size, 18px, 28px, 360px, 1600px);
+    color: #191e24;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 0;
+  }
+}

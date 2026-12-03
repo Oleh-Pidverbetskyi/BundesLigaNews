@@ -1,0 +1,62 @@
+.navigation {
+  position: relative;
+  flex-shrink: 1;
+  background-color: #fff;
+
+  z-index: 3;
+
+  @include respond-to(xm) {
+    border-bottom: toRem(1) solid #e9ebed;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: toRem(24);
+
+    @include respond-to(xm) {
+      padding: toRem(16) 0;
+    }
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    column-gap: toRem(16);
+
+    @include respond-to(xm) {
+      display: none;
+    }
+  }
+
+  &__link {
+    font-size: toRem(16);
+    padding-bottom: toRem(16);
+    padding-top: toRem(16);
+    color: rgb(136, 140, 144);
+    text-transform: capitalize;
+    font-weight: 500;
+    background: linear-gradient(#ff404a, #ff404a);
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    transition: all 0.3s ease-out;
+    display: flex;
+    align-items: center;
+    background-size: 0% 4%;
+    max-width: max-content;
+
+    &:hover {
+      color: rgb(52, 56, 60);
+      background-size: 100% 4%;
+    }
+
+    @include respond-to(xm) {
+      padding: 6px 0;
+    }
+  }
+
+  &__link--active {
+    background-size: 100% 4%;
+  }
+}

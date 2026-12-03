@@ -1,0 +1,328 @@
+.review {
+  background: #f4f5f6;
+}
+
+.review-head {
+  margin-top: 24px;
+  &__img-wrap {
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &::before {
+      content: "";
+      position: absolute;
+      background: #000e14;
+      display: block;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  &__text-box {
+    position: absolute;
+    z-index: 3;
+  }
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &:hover .review-head__link-img {
+      opacity: 1;
+      transform: scale(1.1);
+      transition: transform 0.3s ease-in;
+    }
+  }
+
+  &__link-img {
+    width: 100px;
+    aspect-ratio: 1;
+    opacity: 0.7;
+    transition: transform 0.3s ease-in;
+  }
+
+  &__link-text {
+    margin-top: 1rem;
+    font-size: 32px;
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  &__body {
+    background: #fff;
+    padding: 16px;
+  }
+
+  &__body-teams-wrapper {
+    display: flex;
+    align-items: flex-start;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e1e1e1;
+
+    @include respond-to(phone) {
+      gap: 16px;
+    }
+  }
+
+  &__body-team-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  &__body-teams-wrapper--flex-end {
+    align-items: flex-end;
+  }
+
+  &__body-team {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 24px;
+    color: #000e14;
+    font-weight: 700;
+    text-transform: uppercase;
+
+    &:hover {
+      color: #ff404a;
+    }
+
+    @include respond-to(tablet) {
+      font-size: 18px;
+    }
+    @include respond-to(tablet) {
+      gap: 0;
+    }
+  }
+
+  &__body-team-logo {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+
+    @include respond-to(tablet) {
+      width: 60px;
+      height: 60px;
+    }
+  }
+
+  &__body-score-box {
+    display: flex;
+    gap: 4px;
+  }
+
+  &__body-team-score {
+    width: 72px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid transparent;
+    justify-content: space-between;
+    padding-bottom: 8px;
+
+    @include respond-to(tablet) {
+      width: 42px;
+      height: 50px;
+    }
+  }
+}
+
+.review-head__body-team-name {
+  @include respond-to(phone) {
+    display: none;
+  }
+}
+
+.review-head__body-team-score-team1 {
+  background-color: #fff;
+  border-color: #000e14;
+  color: #000e14;
+}
+.review-head__body-team-score-team2 {
+  background-color: #000e14;
+  border-color: #000e14;
+  color: #fff;
+}
+
+.review-head__body-team-score-name {
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  @include respond-to(tablet) {
+    font-size: 14px;
+  }
+}
+
+.review-head__body-team-score-point {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 38px;
+
+  @include respond-to(tablet) {
+    font-size: 28px;
+    line-height: 20px;
+  }
+}
+
+.review-head__body-goal {
+  margin-right: 12px;
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  &:hover {
+    color: #ff404a;
+  }
+}
+
+.review-head__body-goal-time {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.review-head__body-goal-player {
+  font-size: 14px;
+  text-align: right;
+}
+
+.review-head-body__arena-wrapper {
+  padding: 16px 0 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.review-head__body-arena,
+.review-head__body-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.review-head__body-arena-icon {
+  width: 40px;
+  aspect-ratio: 16/9;
+}
+
+.review-body {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr;
+  gap: 16px;
+  margin-top: 24px;
+  padding-bottom: 25px;
+
+  @include respond-to(md) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.review-body__left-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.review-stats-container {
+  background-color: #fff;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.review-stats-box {
+  margin-bottom: 16px;
+}
+.review-stats_-title {
+  font-size: 16px;
+  color: #ff404a;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.review-stats__row {
+  display: flex;
+  align-items: center;
+  column-gap: 8px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+.review-stats__row-point {
+  color: #000e14;
+  font-weight: 700;
+  width: 24px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.review-stats__row-bar {
+  flex: 1;
+  height: 8px;
+  display: flex;
+  column-gap: 3px;
+}
+.review-stats__row-bar-team1 {
+  background: #c9cccf;
+}
+.review-stats__row-bar-team2 {
+  background: #000e14;
+}
+
+.comments {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: #fff;
+  padding: 16px;
+
+  @include respond-to(sm) {
+    padding: 8px;
+  }
+}
+
+.comments__item {
+  background-color: #f4f5f6;
+  display: flex;
+}
+
+.comments__minutes {
+  flex: 0 0 45px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background-color: #000e14;
+  color: #fff;
+  min-height: 3.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.comments__text {
+  flex: auto;
+  padding: 0 1.25rem;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: 600;
+}

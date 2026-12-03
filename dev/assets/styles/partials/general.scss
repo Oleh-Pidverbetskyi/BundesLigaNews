@@ -1,0 +1,147 @@
+.general {
+  background: #191e24;
+  padding-top: toRem(40);
+
+  &__wrap {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+    @include respond-to(md) {
+      grid-template-columns: 1fr;
+      grid-row-gap: 24px;
+    }
+  }
+
+  &__left-block {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__right-block {
+    background: #f4f5f6;
+
+    @include respond-to(md) {
+      display: none;
+    }
+  }
+
+  &__slider {
+    height: 100%;
+  }
+
+  &__link {
+    position: relative;
+    color: #fff;
+
+    &:hover {
+      color: #ff404a;
+    }
+  }
+
+  &__link-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  &__link-box {
+    padding: 15px 20px;
+    background-color: rgba(25, 30, 36, 0.7);
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+
+    @include respond-to(tablet) {
+      padding: 8px 10px;
+    }
+  }
+
+  &__link-box-text {
+    font-size: 15px;
+    background: #ffffffcc;
+    padding: toRem(4) toRem(20);
+    display: inline-flex;
+    font-weight: 600;
+    position: absolute;
+    left: 0;
+    top: toRem(-35);
+    color: rgb(25, 30, 36);
+
+    @include respond-to(tablet) {
+      font-size: 12px;
+    }
+    @include respond-to(xs) {
+      top: -120px;
+    }
+  }
+
+  &__link-box-title {
+    @include clamp(font-size, 18px, 28px, 360px, 1600px);
+    @include line-clamp(2);
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  &__list-link {
+    padding-left: 15px;
+    padding-bottom: 5px;
+    padding-right: 15px;
+    padding-top: 15px;
+    background: #3a3a3a;
+    height: 100%;
+    color: #fff;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      color: #ff404a;
+    }
+
+    &.is-active {
+      font-weight: 600;
+      background: #191e24;
+      border-bottom: 2px solid #ff404a;
+    }
+
+    @include respond-to(tablet) {
+      padding-left: 8px;
+      padding-right: 8px;
+      padding-top: 8px;
+    }
+    @include respond-to(sm) {
+      padding-left: 4px;
+      padding-right: 4px;
+      padding-top: 4px;
+    }
+  }
+
+  &__list-link-img {
+    width: 100%;
+    margin-bottom: 10px;
+    aspect-ratio: 16 / 10;
+  }
+
+  &__list-link-img-wrap {
+    position: relative;
+  }
+
+  &__list-link-slogan {
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    display: inline-flex;
+    padding: 2px 5px;
+    background: #ffffffcc;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgb(25, 30, 36);
+  }
+
+  &__list-link-text {
+    font-size: 14px;
+    @include line-clamp(2);
+  }
+}

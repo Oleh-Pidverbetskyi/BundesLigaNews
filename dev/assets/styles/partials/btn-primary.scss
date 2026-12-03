@@ -1,0 +1,19 @@
+.btn-primary {
+  padding: 7px;
+  background: #002a50;
+  display: inline-flex;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+  column-gap: 4px;
+  align-items: center;
+
+  &:hover {
+    background: #ff404a;
+  }
+
+  &__wrap {
+    display: flex;
+    justify-content: center;
+  }
+}

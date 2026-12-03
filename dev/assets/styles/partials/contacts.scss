@@ -1,0 +1,223 @@
+.contacts {
+  padding-bottom: 24px;
+}
+
+.contacts__inner {
+  padding-top: 24px;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  margin-bottom: 24px;
+
+  @include respond-to(tablet) {
+    flex-direction: column;
+  }
+}
+
+.contact__about-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contacts__subtitle {
+  color: rgb(25, 30, 36);
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.contacts__location {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+.contacts__link {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  margin-bottom: 20px;
+}
+.contacts__location-img {
+  width: 18px;
+  height: 18px;
+}
+.contacts__location-text {
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(68, 76, 79);
+}
+.contacts__link-img {
+  width: 18px;
+  height: 18px;
+}
+.contacts__link-text {
+  color: rgb(68, 76, 79);
+}
+.contacts__map {
+  max-width: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.contacts__info {
+  margin-bottom: 20px;
+}
+.contacts__info-text {
+  color: rgb(8, 48, 94);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.contacs__info-link {
+  color: rgb(0, 87, 184);
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  transition: all 0.3s ease-out;
+}
+.contacs__info-link:hover {
+  color: rgb(8, 48, 94);
+}
+.contacs__info-link-img {
+  width: 18px;
+  height: 18px;
+}
+.contacs__info-link-text {
+  background: #f2f2f2;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+/* Card wrapper to match your blocks */
+.contacts__form-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 640px;
+}
+
+/* Typography to align with current contacts */
+.contacts__label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(25, 30, 36);
+  margin-bottom: 6px;
+}
+
+.contacts__note {
+  font-size: 12px;
+  color: rgb(68, 76, 79);
+  margin-top: 12px;
+}
+
+/* Field group */
+.contacts__field {
+  margin-bottom: 16px;
+}
+
+/* Control with leading icon (like location/phone rows) */
+.contacts__control {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contacts__control--textarea {
+  align-items: flex-start;
+}
+
+/* Icons – reuse your 18x18 visual scale */
+.contacts__icon {
+  font-size: 20px;
+  line-height: 1;
+  color: rgb(68, 76, 79);
+  flex: 0 0 20px;
+}
+
+/* Inputs */
+.contacts__input,
+.contacts__textarea {
+  flex: 1 1 auto;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: rgb(68, 76, 79);
+  background: transparent;
+}
+
+.contacts__input::placeholder,
+.contacts__textarea::placeholder {
+  color: rgba(68, 76, 79, 0.6);
+}
+
+.contacts__textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Focus state – brand blue like links/info */
+.contacts__control:focus-within {
+  border-color: rgb(0, 87, 184);
+  box-shadow: 0 0 0 3px rgba(0, 87, 184, 0.12);
+}
+
+/* Errors (hidden by default, show with .is-invalid on control) */
+.contacts__error {
+  display: none;
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #b00020;
+}
+
+.contacts__control.is-invalid {
+  border-color: #b00020;
+  box-shadow: 0 0 0 3px rgba(176, 0, 32, 0.12);
+}
+
+.contacts__control.is-invalid + .contacts__error,
+.contacts__error.is-visible {
+  display: block;
+}
+
+/* Button – matches your accent usage */
+.contacts__btn {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 8px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(0, 87, 184); /* same family as .contacs__info-link */
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  transition: transform 0.15s ease, background 0.25s ease;
+}
+
+.contacts__btn:hover {
+  background: rgb(8, 48, 94);
+}
+.contacts__btn:active {
+  transform: translateY(1px);
+}
+
+.contacts__btn-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Responsive – keep breathing room on phones */
+@media (max-width: 576px) {
+  .contacts__form-card {
+    padding: 16px;
+  }
+  .contacts__control {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="gu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Clubs</title>
+    <meta name="description" content="Main" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="index" />
+    <link rel="icon" type="image/webp" href="/assets/images/favicon.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script type="module" crossorigin src="/assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/styles/main.css">
+  </head>
+
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top__inner">
+            <ul class="header-top__menu">
+              <li class="header-top__menu-item">
+                <a href="/contacts" class="header-top__menu-link">Contacts</a>
+              </li>
+              <li class="header-top__menu-item header-top-menu-link--bord">
+                <a href="/contacts" class="header-top__menu-link">Media Area</a>
+              </li>
+              <li class="header-top__menu-item">
+                <a
+                  href="#partners"
+                  class="header-top__menu-link header-top-menu-link--bord"
+                  >Partners</a
+                >
+              </li>
+            </ul>
+            <ul class="header-top-list">
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">Broadcaster</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link"> Common Ground </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link">DFL</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none">
+                  <img
+                    class="header-top-list__link-img"
+                    src="/assets/images/b21b0d65d95a007dc0141d7629c45500.webp"
+                    alt="BundesLiga App"
+                  />
+                  <span class="header-top-list__link-text">Bundesliga App</span>
+                </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/" class="header-top-list__link border-none"
+                  ><img
+                    class="header-top-list__link-img"
+                    src="/assets/images/b21b0d65d95a007dc0141d7629c45500.webp"
+                  /><span class="header-top-list__link-text"
+                    >fantasy manager</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navigation">
+        <div class="container">
+          <div class="navigation__inner">
+            <a href="/" class="logo">
+              <img
+                class="logo__img"
+                src="/assets/images/d58d675c9833629184948e8f786cc33a.webp"
+                alt="main logo"
+              />
+            </a>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/">home</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/news">news</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/schedule">schedule</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/results">results</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/standings">Standings</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/reviews">reviews</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/videos">Videos</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/post">post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/video-post">video post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/teams">Clubs</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/team">Club</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/player">player</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/contacts">Contacts</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navigation__list navigation-mobile">
+          <li class="navigation__item">
+            <a class="navigation__link" href="/"> home </a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/news">news</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/schedule">schedule</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/results">results</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/standings">standings</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/reviews">Reviews</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/videos">Videos</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/post">post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/video-post">video post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/teams">Clubs</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/team">Club</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/player">player</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/contacts">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="clubs">
+        <div class="container">
+          <h2 class="clubs__title">Clubs</h2>
+          <span class="club__season-title reset-span">Season 2024-2025</span>
+          <ul class="clubs__list reset-list">
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/64bedb1d5779e55b556b611a8529d8cd.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Bayer 04</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">Bay Arena</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/26e64e469d52126c9be75b872ed3ab08.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfB Stuttgart</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/DFL-STA-00000B_B.webp"
+                    /><span class="clubs__link-text reset-span">
+                      MHPArena
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/bbb6ee8c99accf21b404f681048d8d2b.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC Bayern München</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/6d229410d719d67279272489c6c58d21.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Allianz Arena
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/0c149dd64a56926ca68d9e07ca192e55.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">RB Leipzig</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span"
+                      >Red Bull Arena</span
+                    >
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Borrusia Dortmund</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      SIGNAL IDUNA PARK
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/17f07ef3a54b8752a6bac8549ec1c5f9.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Eintracht Frankfurt</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Deutsche Bank Park
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/60c459d5bc6963d1a8d0638ede415c52.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">TSG Hoffenheim</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">Bay Arena</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/dfdb4a19ad03388d67b47432aa09e4aa.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FC Heidenheim 1846</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Voith-Arena
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/c830f3ea1209d75445fb699a1809a229.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">SV Werder Bremen</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Weserstadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/6c3cdf014c53bc2faf9f13c5b74fc72d.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">SC Freiburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Europa-Park Stadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/7e12a2fbfbc3cffd0d0257c316bc0052.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC Augsburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      WWK ARENA
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/dd6cc951dc4e9b5648f8c7d6e4d08ef5.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfL Wolfsburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Volkswagen Arena
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/ab4e93ba2829c23b2a75ce85215215d6.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FSV Mainz 05</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      MEWA ARENA
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/68677b791dd658b947a00b6b81f2b7fc.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Borussia Mönchengladbach</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      BORUSSIA-PARK
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/348ef7caaff8f045a14bac1b7d1419c2.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FC Union Berlin</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      An der Alten Försterei
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/bbde1807a6c01de892b9b2b6abb451ed.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfL Bochum 1848</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Vonovia Ruhrstadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/5b7ac0472a0d6e5f8f2b5f2dfc1b091c.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC St. Pauli</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Millerntor-Stadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link reset-link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/assets/images/ac426bcbae54e9da5f2213b9b4d878c6.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Holstein Kiel</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text reset-span">
+                      Holstein-Stadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-partner">
+        <div class="container">
+          <div
+            class="splide"
+            id="partnres-slider"
+            aria-label="partners-slider"
+            data-partners-slider
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/65886f7b698a675db3ecdca88d78f71f.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/62b5ed4222e249bfeb3c370f95f792c9.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/assets/images/58d54a685ff9a121516aaf2034887c34.webp"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container">
+          <div class="footer__main-wrap">
+            <a class="footer__logo" href="#"
+              ><img
+                class="footer__logo-img"
+                src="/assets/images/e12f0e8ec2eefe98a31679a8cc8f07e3.webp" /></a
+            ><span class="footer__text"
+              >© 2024 DFL Deutsche Fußball Liga GmbH</span
+            >
+            <div class="footer__box">
+              <ul class="footer__menu">
+                <li class="footer__item">
+                  <a class="footer__link" href="#">contacts</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#">media</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#">partners</a>
+                </li>
+                <li class="footer__item">
+                  <a class="footer__link" href="#">Portale</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

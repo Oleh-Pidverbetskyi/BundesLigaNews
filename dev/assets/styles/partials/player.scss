@@ -1,0 +1,178 @@
+.player {
+  background: #ffd900;
+}
+.player__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100%;
+  @include respond-to(sm) {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+}
+.player__left-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 70px;
+
+  @include respond-to(sm) {
+    align-items: center;
+  }
+}
+
+.player-head__item-descr {
+  font-weight: 700;
+}
+
+.player-box {
+  display: flex;
+  align-items: center;
+  column-gap: 20px;
+}
+.player-box__number {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 80px;
+}
+.player-box__nickname {
+  font-size: 32px;
+}
+.player-box__name {
+  line-height: 26px;
+}
+.player-box__surname {
+  font-weight: 700;
+}
+.player__wrap {
+  padding-top: 20px;
+
+  @include respond-to(sm) {
+    padding-bottom: 20px;
+  }
+}
+.player-head__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 16px;
+
+  @include respond-to(md) {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  @include respond-to(sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.player-head__item {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  gap: 10px;
+
+  @include respond-to(sm) {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+.player-head__item-link {
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+}
+.player-head__item-nationality {
+  display: flex;
+  column-gap: 8px;
+  align-items: center;
+}
+.player-head__item-flag {
+  width: 22px;
+  height: 16px;
+}
+.player-head__img-wrap {
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.player-head__img {
+  position: static;
+  bottom: -10px;
+  width: 350px;
+  aspect-ratio: 1 / 1;
+  z-index: 3;
+
+  @include respond-to(sm) {
+    position: static;
+  }
+}
+.player-descr {
+  background: #f4f5f6;
+  padding-top: 64px;
+}
+.player-descr-stat {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.player-descr-game__title {
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.player-career {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.player-career-year {
+  padding-left: 16px;
+  padding-right: 16px;
+  border-style: solid;
+  border-top-width: 0;
+  border-right-width: 0;
+  border-bottom-width: 1px;
+  border-left-width: 0;
+  border-bottom-color: rgb(0, 0, 0);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.player-career-year-text {
+  font-size: 12px;
+}
+.player-career__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-bottom: 32px;
+}
+.player-carer-box {
+  margin-bottom: 16px;
+}
+.player-carer-box:last-child {
+  margin-bottom: 0;
+  padding-bottom: 20px;
+}
+.player-carer-box-title {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 0px;
+}
+.player-carer-box-text {
+  margin-bottom: 0;
+  font-size: 17px;
+  line-height: 30px;
+}
+.player-carer-box-text__small {
+  font-size: 12px;
+}
+
+.player__other {
+  padding-bottom: 48px;
+}

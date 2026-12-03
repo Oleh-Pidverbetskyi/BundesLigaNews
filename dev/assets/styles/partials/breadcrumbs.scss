@@ -1,0 +1,26 @@
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 20px 0 0 0;
+}
+
+.breadcrumbs__item {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.breadcrumbs__link {
+  color: rgb(64, 64, 64);
+  &:hover {
+    color: #ff404a;
+  }
+}
+
+.breadcrumbs__item--active {
+  color: #ff404a;
+}

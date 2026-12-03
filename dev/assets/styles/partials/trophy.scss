@@ -1,0 +1,45 @@
+.cup {
+  padding-bottom: 60px;
+  padding-top: 30px;
+}
+.cup__list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-gap: 24px;
+}
+
+.cup__link {
+  padding-bottom: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 30px;
+  border: 1px solid #c9cccf;
+  color: #212529;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+}
+.cup__link:hover {
+  filter: grayscale(0%);
+}
+.cup__link-img {
+  width: 151px;
+  height: 221px;
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 40px;
+}
+.cup__link-text {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.51);
+  font-weight: 600;
+}
+.cup__link-title {
+  font-size: 20px;
+  text-transform: capitalize;
+}

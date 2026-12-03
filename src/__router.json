@@ -1,0 +1,81 @@
+[
+  {
+    "file": "pages/main.html",
+    "name": "Main",
+    "pin": "",
+    "url": "",
+    "isHome": true
+  },
+  {
+    "file": "pages/news.html",
+    "name": "News",
+    "pin": "",
+    "url": "news"
+  },
+  {
+    "file": "pages/schedule.html",
+    "name": "schedule",
+    "pin": "",
+    "url": "schedule"
+  },
+  {
+    "file": "pages/post.html",
+    "name": "Post",
+    "pin": "",
+    "url": "post"
+  },
+  {
+    "file": "pages/videos.html",
+    "name": "Videos",
+    "pin": "",
+    "url": "videos"
+  },
+  {
+    "file": "pages/standings.html",
+    "name": "Standings",
+    "pin": "",
+    "url": "standings"
+  },
+  {
+    "file": "pages/results.html",
+    "name": "Results",
+    "pin": "",
+    "url": "results"
+  },
+  {
+    "file": "pages/reviews.html",
+    "name": "Reviews",
+    "pin": "",
+    "url": "reviews"
+  },
+  {
+    "file": "pages/video-post.html",
+    "name": "Video Post",
+    "pin": "",
+    "url": "video-post"
+  },
+  {
+    "file": "pages/teams.html",
+    "name": "Teams",
+    "pin": "",
+    "url": "teams"
+  },
+  {
+    "file": "pages/team.html",
+    "name": "Team",
+    "pin": "",
+    "url": "team"
+  },
+  {
+    "file": "pages/player.html",
+    "name": "Player",
+    "pin": "",
+    "url": "player"
+  },
+  {
+    "file": "pages/contacts.html",
+    "name": "Contacts",
+    "pin": "",
+    "url": "contacts"
+  }
+]

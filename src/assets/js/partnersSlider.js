@@ -1,0 +1,1 @@
+function s(){const e=document.querySelector("[data-partners-slider]");if(!e||e.dataset.inited)return;new Splide("#partnres-slider",{type:"loop",arrows:!1,pagination:!1,drag:!1,autoWidth:!0,gap:"16px",clones:10,easing:"linear",speed:0,autoScroll:{speed:2,pauseOnHover:!1,pauseOnFocus:!1}}).mount(window.splide.Extensions)}export{s as default};

@@ -1,0 +1,6 @@
+.splide__arrow {
+  @include respond-to(sm) {
+    width: 24px;
+    height: 24px;
+  }
+}
