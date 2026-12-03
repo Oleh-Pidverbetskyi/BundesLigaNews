@@ -13,7 +13,7 @@ const __dirname = path.dirname(__filename);
 
 // ---- Configuration Constants ------------------------------------------------
 const CONFIG = {
-  ghRepoName: "Cars",
+  ghRepoName: "BundesLigaNews",
   // Directories
   imageDir: path.resolve(__dirname, "dev/assets/images"),
   entryScss: path.resolve(__dirname, "dev/assets/styles/main.scss"),
