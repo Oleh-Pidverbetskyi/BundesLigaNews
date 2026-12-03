@@ -1,0 +1,2336 @@
+<!doctype html>
+<html lang="gu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Main</title>
+    <meta name="description" content="Main" />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="index" />
+    <link rel="icon" type="image/webp" href="/BundesLigaNews/assets/images/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script type="module" crossorigin src="/BundesLigaNews/assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="/BundesLigaNews/assets/styles/main.css">
+  </head>
+
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top__inner">
+            <ul class="header-top__menu">
+              <li class="header-top__menu-item">
+                <a href="/BundesLigaNews/pages/contacts.html" class="header-top__menu-link">Contacts</a>
+              </li>
+              <li class="header-top__menu-item header-top-menu-link--bord">
+                <a href="/BundesLigaNews/pages/contacts.html" class="header-top__menu-link">Media Area</a>
+              </li>
+              <li class="header-top__menu-item">
+                <a
+                  href="#partners"
+                  class="header-top__menu-link header-top-menu-link--bord"
+                  >Partners</a
+                >
+              </li>
+            </ul>
+            <ul class="header-top-list">
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link">Broadcaster</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link"> Common Ground </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link">DFL</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link border-none">
+                  <img
+                    class="header-top-list__link-img"
+                    src="/BundesLigaNews/assets/images/logo.webp"
+                    alt="BundesLiga App"
+                  />
+                  <span class="header-top-list__link-text">Bundesliga App</span>
+                </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link border-none"
+                  ><img
+                    class="header-top-list__link-img"
+                    src="/BundesLigaNews/assets/images/logo.webp"
+                  /><span class="header-top-list__link-text"
+                    >fantasy manager</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navigation">
+        <div class="container">
+          <div class="navigation__inner">
+            <a href="/BundesLigaNews/" class="logo">
+              <img
+                class="logo__img"
+                src="/BundesLigaNews/assets/images/logo.webp"
+                alt="main logo"
+              />
+            </a>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/">home</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/news.html">news</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/schedule.html">schedule</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/results.html">results</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/standings.html">Standings</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/reviews.html">reviews</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/videos.html">Videos</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/post.html">post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/video-post.html">video post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/clubs.html">Clubs</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/club.html">Club</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/player.html">player</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/contacts.html">Contacts</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navigation__list navigation-mobile">
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/"> home </a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/news.html">news</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/schedule.html">schedule</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/results.html">results</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/standings.html">standings</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/reviews.html">Reviews</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/videos.html">Videos</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/post.html">post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/video-post.html">video post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/clubs.html">Clubs</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/club.html">Club</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/player.html">player</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/contacts.html">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="general">
+        <div class="container">
+          <div class="general__wrap">
+            <div class="general__left-block" data-main-carousel>
+              <div
+                id="main-carousel"
+                class="splide"
+                aria-label="slider with thumbnails"
+              >
+                <div class="splide__track">
+                  <ul class="splide__list general__slider">
+                    <li class="splide__slide">
+                      <a class="general__link"
+                        ><img
+                          class="general__link-img"
+                          src="/BundesLigaNews/assets/images/af1732db9c6209000f56e02cae2329fb.webp"
+                        />
+                        <div class="general__link-box">
+                          <span class="general__link-box-text">BundesLiga</span>
+                          <h2 class="general__link-box-title">
+                            Bundesliga top scorers race: Who is challenging
+                            Harry Kane for 2024/25 honour?
+                          </h2>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__link"
+                        ><img
+                          class="general__link-img"
+                          src="/BundesLigaNews/assets/images/c6f1c8d09379dfae2829a513790d8998.webp"
+                        />
+                        <div class="general__link-box">
+                          <span class="general__link-box-text">BundesLiga</span>
+                          <h2 class="general__link-box-title">
+                            Mainz learn Conference League play-off round fate
+                          </h2>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__link"
+                        ><img
+                          class="general__link-img"
+                          src="/BundesLigaNews/assets/images/e95236f612305e8ba2a52afa423da61c.webp"
+                        />
+                        <div class="general__link-box">
+                          <span class="general__link-box-text">BundesLiga</span>
+                          <h2 class="general__link-box-title">
+                            Harry Kane named Bundesliga Player of the Season!
+                          </h2>
+                        </div>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__link"
+                        ><img
+                          class="general__link-img"
+                          src="/BundesLigaNews/assets/images/4ffdc4442981f133e9a839da9dbb9814.webp"
+                        />
+                        <div class="general__link-box">
+                          <span class="general__link-box-text">BundesLiga</span>
+                          <h2 class="general__link-box-title">
+                            EA FC FUTURES joins Bundesliga Common Ground
+                          </h2>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div
+                id="thumbnails"
+                class="splide general__slider"
+                aria-label="The carousel with thumbnails. Selecting a thumbnail will change the Beautiful Gallery carousel."
+              >
+                <div class="splide__track general__slider">
+                  <ul class="splide__list">
+                    <li class="splide__slide">
+                      <a class="general__list-link" href="#" data-index="0">
+                        <div class="general__list-link-img-wrap">
+                          <img
+                            class="general__list-link-img"
+                            src="/BundesLigaNews/assets/images/af1732db9c6209000f56e02cae2329fb.webp"
+                          /><span class="general__list-link-slogan"
+                            >Bundesliga</span
+                          >
+                        </div>
+                        <p class="general__list-link-text">
+                          Top of the Bundesliga with a small but welcome cushion
+                          on the chasing pack, Bayern are in a much better place
+                          at the end of the calendar year than when it started
+                        </p>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__list-link" href="#" data-index="1">
+                        <div class="general__list-link-img-wrap">
+                          <img
+                            class="general__list-link-img"
+                            src="/BundesLigaNews/assets/images/c6f1c8d09379dfae2829a513790d8998.webp"
+                          /><span class="general__list-link-slogan"
+                            >Bayern</span
+                          >
+                        </div>
+                        <p class="general__list-link-text">
+                          Mainz learn Conference League play-off round fate
+                        </p>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__list-link" href="#" data-index="2">
+                        <div class="general__list-link-img-wrap">
+                          <img
+                            class="general__list-link-img"
+                            src="/BundesLigaNews/assets/images/e95236f612305e8ba2a52afa423da61c.webp"
+                          /><span class="general__list-link-slogan"
+                            >Bayern</span
+                          >
+                        </div>
+                        <p class="general__list-link-text">
+                          Not sure what to look out for in the Bundesliga in
+                          2025/26? Not to worry, we’ve got you covered!
+                        </p>
+                      </a>
+                    </li>
+                    <li class="splide__slide">
+                      <a class="general__list-link" href="#" data-index="3">
+                        <div class="general__list-link-img-wrap">
+                          <img
+                            class="general__list-link-img"
+                            src="/BundesLigaNews/assets/images/4ffdc4442981f133e9a839da9dbb9814.webp"
+                          /><span class="general__list-link-slogan"
+                            >Dortmund</span
+                          >
+                        </div>
+                        <p class="general__list-link-text">
+                          Top of the Bundesliga with a small but welcome cushion
+                          on the chasing pack, Bayern are in a much better place
+                          at the end of the calendar year than when it
+                          started...
+                        </p>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="general__right-block">
+              <div class="widget">
+                <div class="widget-head widget-head-z-index">
+                  <h2 class="widget-head__title">
+                    <a class="widget-head__title-link">videogallery</a>
+                  </h2>
+                  <div class="widget-arrow">
+                    <a class="widget-arrow__link"
+                      ><img
+                        class="widget-arrow__link-img"
+                        src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                    /></a>
+                  </div>
+                </div>
+                <div class="widget-body">
+                  <a class="widget-card"
+                    ><img
+                      class="widget-card__img"
+                      src="/BundesLigaNews/assets/images/1560017e6d32fde3a6c7220c445810a7.webp"
+                    />
+                    <div class="widget-card__body">
+                      <h5 class="widget-card__body-title">
+                        The season so far in numbers
+                      </h5>
+                      <span class="widget-card__body-date">
+                        <time datetime="2025-08-06">06 august 2025</time>
+                      </span>
+                    </div>
+                  </a>
+                  <ul class="widget__list">
+                    <li class="widget__item">
+                      <a class="widget__link"
+                        ><img
+                          class="widget__link-img"
+                          src="/BundesLigaNews/assets/images/fe9902f2bf1cabd43489fac36564e76a.webp"
+                      /></a>
+                    </li>
+                    <li class="widget__item">
+                      <a class="widget__link"
+                        ><img
+                          class="widget__link-img"
+                          src="/BundesLigaNews/assets/images/c53dd493e47cf5bf37eb23383c3b8b5e.webp"
+                      /></a>
+                    </li>
+                    <li class="widget__item">
+                      <a class="widget__link"
+                        ><img
+                          class="widget__link-img"
+                          src="/BundesLigaNews/assets/images/c53dd493e47cf5bf37eb23383c3b8b5e.webp"
+                      /></a>
+                    </li>
+                    <li class="widget__item">
+                      <a class="widget__link"
+                        ><img
+                          class="widget__link-img"
+                          src="/BundesLigaNews/assets/images/71d937dd2fd26c74723fcd5195b950ee.webp"
+                      /></a>
+                    </li>
+                  </ul>
+                  <div class="btn-primary__wrap">
+                    <a class="btn-primary" href="#"
+                      ><span class="btn-primary-text"
+                        >VAI ALLA MEDIAGALLERY </span
+                      ><span class="material-icons-outlined chevron_right"
+                        >chevron_right</span
+                      ></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="banner">
+        <div class="container">
+          <a class="banner__link" href="#">
+            <!-- <img
+              class="banner__link-img"
+              src="/assets/images/1664e7123366abbdd17522572333489f.webp"/> -->
+          </a>
+        </div>
+      </div>
+      <div class="tidings">
+        <div class="container">
+          <div class="tindings__wrap">
+            <div class="tindings__left-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">In primo piano</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <div class="tindings__inner">
+                <div class="tindings__inner-left-block">
+                  <a class="tindings__link" href="#">
+                    <div class="tindings__link-img-wrap">
+                      <img
+                        class="tindings__link-img"
+                        src="/BundesLigaNews/assets/images/27e4e85b567c0f0e4907bb3f210f64e9.webp"
+                      /><span class="tindings__link-slogan">Mainz</span>
+                    </div>
+                    <h5 class="tindings__link-title">
+                      From relegation battles to Europe for Mainz?
+                    </h5>
+                    <p class="tindings__link-text">
+                      Dortmund coach Niko Kovač has “several scenarios in mind”
+                      after his sides latest pre-season win over Lille on
+                      Saturday.
+                    </p>
+                    <span class="widget-card__body-date">15 november 2024</span>
+                  </a>
+                </div>
+                <div class="tindings__inner-right-block">
+                  <ul class="tindings__list">
+                    <li class="tindings__item">
+                      <a
+                        class="tindings__item-link tindings__item-link-bn"
+                        href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/ed93639fdb7c1c72d95c2804aae904d2.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Matchday 15 overview
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Take a look at the key events from the final weekend
+                            of Bundesliga action in 2024!
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/4298ab0dbf8c972ffd99cec36818b414.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">Partner</h5>
+                          <p class="tindings__item-link-text">
+                            Signed shirts, footballs and other prizes up for
+                            grabs until December 15!
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/d2e5775cdb15f246b947197e7516c62a.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Leaders Bayern thrash Leipzig
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Bayern cemented their place at the top of the
+                            Bundesliga going into the winter break with a
+                            swashbuckling win over title rivals Leipzig.
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="tindings__right-block tindings__right-block-dn">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Membership</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <div class="tindings__banner">
+                <a class="tindings__right-block-link" href="#">
+                  <img
+                    class="tindings__right-block-link-img"
+                    src="/BundesLigaNews/assets/images/71956a4a1e219d309c5191bd46b45924.webp"
+                  />
+                </a>
+                <div class="tindings__right-block-link-body">
+                  <div class="arrow">
+                    <a class="widget-arrow__link"
+                      ><img
+                        class="widget-arrow__link-img"
+                        src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                    /></a>
+                  </div>
+                  <p class="tindings__right-block-link-text">
+                    See the benefits of being an official Italy fan club member
+                  </p>
+                  <h4 class="tindings__right-block-link-title">
+                    THE ITALY FAN CLUB
+                  </h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tidings">
+        <div class="container">
+          <div class="tindings__wrap">
+            <div class="tindings__left-block">
+              <div class="tindings__inner">
+                <div class="tindings__inner-left-block">
+                  <div class="widget-head title-main">
+                    <h2 class="title-main__caption">Ticket Office</h2>
+                    <div class="widget-arrow main-arrow">
+                      <a class="widget-arrow__link"
+                        ><img
+                          class="widget-arrow__link-img"
+                          src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                      /></a>
+                    </div>
+                  </div>
+                  <a class="tindings__link" href="#">
+                    <div class="tindings__link-img-wrap">
+                      <img
+                        class="tindings__link-img tindings__link-img-ticket"
+                        src="/BundesLigaNews/assets/images/a33e4351ff72676820f6979c20b809e2.webp"
+                      />
+                    </div>
+                    <div class="tindings__right-block-link-body">
+                      <div class="arrow">
+                        <a class="widget-arrow__link"
+                          ><img
+                            class="widget-arrow__link-img"
+                            src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                        /></a>
+                      </div>
+                      <h4 class="tindings__right-block-link-title">
+                        BUY YOUR TICKET
+                      </h4>
+                    </div>
+                  </a>
+                </div>
+                <div class="tindings__inner-right-block">
+                  <div class="widget-head title-main">
+                    <h2 class="title-main__caption">National Cup</h2>
+                    <div class="widget-arrow main-arrow">
+                      <a class="widget-arrow__link"
+                        ><img
+                          class="widget-arrow__link-img"
+                          src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                      /></a>
+                    </div>
+                  </div>
+                  <ul class="tindings__list">
+                    <li class="tindings__item">
+                      <a
+                        class="tindings__item-link tindings__item-link-bn"
+                        href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/56b3c4f5c6abb6b3274ea837761b00e8.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            How do Bayern and Leipzig stack up?
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Bayern take on recent rivals Leipzig in their final
+                            game before the winter break. The record champions
+                            vs.
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/938abd8f0de075badd057557887bd6ee.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Heidenheim learn play-off opponents
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            The Bundesliga’s Conference League representative
+                            has discovered who they
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/7397a783176364b4828a8ba20537a51b.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Leverkusen&#039;s shining light
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Florian Wirtzs spectacular form has helped put Bayer
+                            Leverkusen right back into the title race.
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="tindings__right-block" data-competition-slider>
+              <div
+                class="splide"
+                id="competition-slider"
+                aria-label="competition"
+              >
+                <div class="splide__track">
+                  <ul class="splide__list">
+                    <li class="splide__slide">
+                      <div class="competition">
+                        <div class="competition__title-wrap">
+                          <a class="competition__title-link"
+                            ><img
+                              class="competition__title-link-img"
+                              src="/BundesLigaNews/assets/images/76d0db525ce48c38fad788534be98c07.webp"
+                            /><span class="competition__title-link-text"
+                              >next matches</span
+                            ></a
+                          >
+                        </div>
+                        <h4 class="competition__title">Bundes Liga</h4>
+                        <h5 class="competition__title-small">Amichevole</h5>
+                        <div class="competition__text-box">
+                          <span class="competition__text">
+                            Tuesday 19 November 2024 , ore 18:15 </span
+                          ><span class="competition__text">La Spezia</span
+                          ><span class="competition__text">Alberto Picco</span>
+                        </div>
+                        <div class="competition__team-wrap">
+                          <div class="competition__team-box">
+                            <img
+                              class="competition__team-logo"
+                              src="/BundesLigaNews/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                            /><a class="competition__team-name">Dortmund</a>
+                          </div>
+                          <span class="competition__team-vs">vs</span>
+                          <div class="competition__team-box">
+                            <img
+                              class="competition__team-logo"
+                              src="/BundesLigaNews/assets/images/7e12a2fbfbc3cffd0d0257c316bc0052.webp"
+                            /><a class="competition__team-name">Ausburg</a>
+                          </div>
+                        </div>
+                        <ul class="countdown">
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">12</span
+                            ><span class="countdown__item-text">days</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">15</span
+                            ><span class="countdown__item-text">Hours</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">3</span
+                            ><span class="countdown__item-text">minutes</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">21</span
+                            ><span class="countdown__item-text">seconds</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li class="splide__slide">
+                      <div class="competition">
+                        <div class="competition__title-wrap">
+                          <a class="competition__title-link"
+                            ><img
+                              class="competition__title-link-img"
+                              src="/BundesLigaNews/assets/images/76d0db525ce48c38fad788534be98c07.webp"
+                            /><span class="competition__title-link-text"
+                              >next matches</span
+                            ></a
+                          >
+                        </div>
+                        <h4 class="competition__title">Bundes Liga</h4>
+                        <h5 class="competition__title-small">Amichevole</h5>
+                        <div class="competition__text-box">
+                          <span class="competition__text">
+                            Tuesday 19 November 2024 , ore 18:15 </span
+                          ><span class="competition__text">La Spezia</span
+                          ><span class="competition__text">Alberto Picco</span>
+                        </div>
+                        <div class="competition__team-wrap">
+                          <div class="competition__team-box">
+                            <img
+                              class="competition__team-logo"
+                              src="/BundesLigaNews/assets/images/dd6cc951dc4e9b5648f8c7d6e4d08ef5.webp"
+                            /><a class="competition__team-name"> Wolfsburg</a>
+                          </div>
+                          <span class="competition__team-vs">vs</span>
+                          <div class="competition__team-box">
+                            <img
+                              class="competition__team-logo"
+                              src="/BundesLigaNews/assets/images/17f07ef3a54b8752a6bac8549ec1c5f9.webp"
+                            /><a class="competition__team-name"> Eintracht</a>
+                          </div>
+                        </div>
+                        <ul class="countdown">
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">2</span
+                            ><span class="countdown__item-text">days</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">21</span
+                            ><span class="countdown__item-text">Hours</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">7</span
+                            ><span class="countdown__item-text">minutes</span>
+                          </li>
+                          <li class="countdown__item">
+                            <span class="countdown__item-number">19</span
+                            ><span class="countdown__item-text">seconds</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tidings clubs-about">
+        <div class="container">
+          <div class="widget-head title-main">
+            <h2 class="title-main__caption">Season 2024-2025</h2>
+            <div class="widget-arrow main-arrow">
+              <a href="/teams" class="widget-arrow__link"
+                ><img
+                  class="widget-arrow__link-img"
+                  src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+              /></a>
+            </div>
+          </div>
+          <ul class="clubs__list">
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/64bedb1d5779e55b556b611a8529d8cd.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Bayer 04 Leverkusen</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">Bay Arena</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/26e64e469d52126c9be75b872ed3ab08.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfB Stuttgart</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/DFL-STA-00000B_B.webp"
+                    /><span class="clubs__link-text"> MHPArena </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/bbb6ee8c99accf21b404f681048d8d2b.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC Bayern München</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/6d229410d719d67279272489c6c58d21.webp"
+                    /><span class="clubs__link-text"> Allianz Arena </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/0c149dd64a56926ca68d9e07ca192e55.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">RB Leipzig</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">Red Bull Arena</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Dortmund</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> SIGNAL IDUNA PARK </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/17f07ef3a54b8752a6bac8549ec1c5f9.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Eintracht</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Deutsche Bank Park </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/60c459d5bc6963d1a8d0638ede415c52.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Hoffenheim</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">Bay Arena</span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/dfdb4a19ad03388d67b47432aa09e4aa.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FC Heidenheim 1846</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Voith-Arena </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/c830f3ea1209d75445fb699a1809a229.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">SV Werder Bremen</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Weserstadion </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/6c3cdf014c53bc2faf9f13c5b74fc72d.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">SC Freiburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">
+                      Europa-Park Stadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/7e12a2fbfbc3cffd0d0257c316bc0052.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC Augsburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> WWK ARENA </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/dd6cc951dc4e9b5648f8c7d6e4d08ef5.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfL Wolfsburg</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Volkswagen Arena </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/ab4e93ba2829c23b2a75ce85215215d6.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FSV Mainz 05</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> MEWA ARENA </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/68677b791dd658b947a00b6b81f2b7fc.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Borussia M</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> BORUSSIA-PARK </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/348ef7caaff8f045a14bac1b7d1419c2.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">1. FC Union Berlin</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">
+                      An der Alten Försterei
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/bbde1807a6c01de892b9b2b6abb451ed.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">VfL Bochum 1848</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text">
+                      Vonovia Ruhrstadion
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/5b7ac0472a0d6e5f8f2b5f2dfc1b091c.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">FC St. Pauli</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Millerntor-Stadion </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+            <li class="clubs__item">
+              <a class="clubs__link" href="#"
+                ><img
+                  class="clubs__link-img"
+                  src="/BundesLigaNews/assets/images/ac426bcbae54e9da5f2213b9b4d878c6.webp"
+                />
+                <div class="clubs__link-text-box">
+                  <h5 class="clubs__link-title">Holstein Kiel</h5>
+                  <div class="clubs__link-arena-wrap">
+                    <img
+                      class="clubs__link-arena-img"
+                      src="/BundesLigaNews/assets/images/5b6a330a8bcf90e3bd46dc99e04b2b67.webp"
+                    /><span class="clubs__link-text"> Holstein-Stadion </span>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <div class="clubs__load-more-btn-wrap">
+            <button class="btn-primary clubs__load-more" data-load-more>
+              load more
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery">
+        <div class="container">
+          <div class="widget-head title-main">
+            <h2 class="title-main__caption">MediaGallery</h2>
+            <div class="widget-arrow main-arrow">
+              <a class="widget-arrow__link"
+                ><img
+                  class="widget-arrow__link-img"
+                  src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+              /></a>
+            </div>
+          </div>
+          <ul class="gallery__list">
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/4b5eead7f262f351ca5e03678228a03f.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">Matchday 15 highlights!</h4>
+                  <p class="gallery__link-text">
+                    Having taken down Bayern Munich and Eintracht Frankfurt,
+                    Mainz fans are dreaming of a new pinnacle in 2025.
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/f6a0e0365b964b1f3a642777f717bab7.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">Who is Piero Hincapié?</h4>
+                  <p class="gallery__link-text">
+                    All you need to know on the Leverkusen and Ecuador defender,
+                    who signed a new long-term deal to stay at the
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/5e441fc49092a9bb2223628ca0e16a29.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">
+                    Grüll scores brace as Bremen beat Union
+                  </h4>
+                  <p class="gallery__link-text">
+                    Marco Grüll led the charge as Bremen recorded a convincing
+                    4-1 victory over Union Berlin.
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/ed93639fdb7c1c72d95c2804aae904d2.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">
+                    Machino shines as Kiel thrash Augsburg
+                  </h4>
+                  <p class="gallery__link-text">
+                    Shuto Machino and Phil Harres both bagged braces as Kiel
+                    raced to a second win of the season.
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/5e441fc49092a9bb2223628ca0e16a29.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">Nazionale A</h4>
+                  <p class="gallery__link-text">
+                    Gladbach&#039;s impressive home form continued with a 4-1
+                    win over Kiel.
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#"
+                ><img
+                  class="gallery__link-img"
+                  src="/BundesLigaNews/assets/images/28d66ee63ffd2b2e93074b862cb3bb49.webp"
+                />
+                <div class="gallery__link-body">
+                  <h4 class="gallery__link-title">Serie A femminile eBay</h4>
+                  <p class="gallery__link-text">
+                    A Tirrenia Azzurrine battute dalla Germania all&#039;esordio
+                    stagionale
+                  </p>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="tidings">
+        <div class="container">
+          <div class="tindings__wrap table-main-wrap">
+            <div class="tindings__left-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Bundesliga table</h2>
+                <div class="widget-arrow main-arrow">
+                  <a href="/BundesLigaNews/pages/standings.html" class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <ul class="team-descr-table__list table-main">
+                <li class="team-descr-table__item team-descr-table__head">
+                  <div class="team-descr-table__place"></div>
+                  <div class="team-descr-table__team"></div>
+                  <div class="team-descr-table__matches">Matches</div>
+                  <div class="team-descr-table__indicator">w</div>
+                  <div class="team-descr-table__indicator">d</div>
+                  <div class="team-descr-table__indicator">l</div>
+                  <div class="team-descr-table__goals">Goals</div>
+                  <div class="team-descr-table__indicator">+/-</div>
+                  <div class="team-descr-table__points">Pts</div>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">1</span>
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                      /><span class="team-desct-table__team-name"
+                        >RB Leipzig</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">6</div>
+                    <div class="team-descr-table__indicator">3</div>
+                    <div class="team-descr-table__indicator">2</div>
+                    <div class="team-descr-table__goals">18:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-green"
+                    >
+                      +9
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      21
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">2</span>
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/c38c61f14ed030b26c941b8aeffc3a7f.webp"
+                      /><span class="team-desct-table__team-name"
+                        >Bayer 04</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">5</div>
+                    <div class="team-descr-table__indicator">6</div>
+                    <div class="team-descr-table__indicator">4</div>
+                    <div class="team-descr-table__goals">23:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-green"
+                    >
+                      +8
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      20
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">3</span
+                      ><img
+                        class="team-descr-table__place-img"
+                        src="/BundesLigaNews/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                      />
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                      /><span class="team-desct-table__team-name"
+                        >Bor Dortmund</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">3</div>
+                    <div class="team-descr-table__indicator">2</div>
+                    <div class="team-descr-table__indicator">5</div>
+                    <div class="team-descr-table__goals">18:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-green"
+                    >
+                      +3
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      19
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">4</span
+                      ><img
+                        class="team-descr-table__place-img"
+                        src="/BundesLigaNews/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                      />
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/9667a71ebedf1fe00abb015c57c3995e.webp"
+                      /><span class="team-desct-table__team-name"
+                        >Borussia M</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">5</div>
+                    <div class="team-descr-table__indicator">1</div>
+                    <div class="team-descr-table__indicator">6</div>
+                    <div class="team-descr-table__goals">18:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-green"
+                    >
+                      +6
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      17
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">5</span
+                      ><img
+                        class="team-descr-table__place-img"
+                        src="/BundesLigaNews/assets/images/c61a43ad613af7ec6a11a16143621530.webp"
+                      />
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/23db3c4aad75298add03b0906cbbf0d2.webp"
+                      /><span class="team-desct-table__team-name"
+                        >Freiburg</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">7</div>
+                    <div class="team-descr-table__indicator">7</div>
+                    <div class="team-descr-table__indicator">2</div>
+                    <div class="team-descr-table__goals">18:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-red"
+                    >
+                      -2
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      17
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a class="team-descr-table__link" href="#">
+                    <div class="team-descr-table__place">
+                      <span class="team-descr-table__place-text">6</span
+                      ><img
+                        class="team-descr-table__place-img"
+                        src="/BundesLigaNews/assets/images/26501b8ea9c5fafc6e78a0e312844c0a.webp"
+                      />
+                    </div>
+                    <div class="team-descr-table__team">
+                      <img
+                        class="team-descr-table__team-logo"
+                        src="/BundesLigaNews/assets/images/a89c73f4091e39f5e05f1547de39444c.webp"
+                      /><span class="team-desct-table__team-name"
+                        >FSV Mainz 05</span
+                      >
+                    </div>
+                    <div
+                      class="team-descr-table__matches team-descr-table__matches-color"
+                    >
+                      11
+                    </div>
+                    <div class="team-descr-table__indicator">4</div>
+                    <div class="team-descr-table__indicator">4</div>
+                    <div class="team-descr-table__indicator">4</div>
+                    <div class="team-descr-table__goals">18:19</div>
+                    <div
+                      class="team-descr-table__indicator team-descr-table__indicator-green"
+                    >
+                      +2
+                    </div>
+                    <div
+                      class="team-descr-table__points team-descr-table__points-color"
+                    >
+                      16
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a href="/BundesLigaNews/pages/standings.html" class="team-descr-table__btn"
+                    >View full table</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="tindings__right-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Latest results</h2>
+                <div class="widget-arrow main-arrow">
+                  <a href="/BundesLigaNews/pages/results.html" class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <ul class="team-descr-results__list">
+                <li class="team-descr-results__iteam">
+                  <a class="team-descr-results__link">
+                    <div
+                      class="team-descr-results__link-team team-descr-results__link-team-end"
+                    >
+                      <span
+                        class="team-descr-results__link-team-name results-team1"
+                        >Bor Dortmund</span
+                      ><img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                      />
+                    </div>
+                    <div class="team-descr-results__link-score">
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >bvb</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >3</span
+                        >
+                      </div>
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >rbl</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                    </div>
+                    <div class="team-descr-results__link-team">
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                      /><span class="team-descr-results__link-team-name"
+                        >RB Leipzig</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-results__iteam">
+                  <a class="team-descr-results__link">
+                    <div
+                      class="team-descr-results__link-team team-descr-results__link-team-end"
+                    >
+                      <span
+                        class="team-descr-results__link-team-name results-team1"
+                      >
+                        Mainz 05
+                      </span>
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/ab4e93ba2829c23b2a75ce85215215d6.webp"
+                      />
+                    </div>
+                    <div class="team-descr-results__link-score">
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >m05</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >3</span
+                        >
+                      </div>
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >bvb</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                    </div>
+                    <div class="team-descr-results__link-team">
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/46379332ef0cbe96517ea624117b4537.webp"
+                      /><span class="team-descr-results__link-team-name"
+                        >Bor Dortmund</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-results__iteam">
+                  <a class="team-descr-results__link">
+                    <div
+                      class="team-descr-results__link-team team-descr-results__link-team-end"
+                    >
+                      <span
+                        class="team-descr-results__link-team-name results-team1"
+                        >Bayer 04 </span
+                      ><img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/64bedb1d5779e55b556b611a8529d8cd.webp"
+                      />
+                    </div>
+                    <div class="team-descr-results__link-score">
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >brb</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >2</span
+                        >
+                      </div>
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >scf</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                    </div>
+                    <div class="team-descr-results__link-team">
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/23db3c4aad75298add03b0906cbbf0d2.webp"
+                      /><span class="team-descr-results__link-team-name"
+                        >SC Freiburg</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-results__iteam">
+                  <a class="team-descr-results__link">
+                    <div
+                      class="team-descr-results__link-team team-descr-results__link-team-end"
+                    >
+                      <span
+                        class="team-descr-results__link-team-name results-team1"
+                        >St Pauli</span
+                      ><img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/5b7ac0472a0d6e5f8f2b5f2dfc1b091c.webp"
+                      />
+                    </div>
+                    <div class="team-descr-results__link-score">
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >bvb</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >scf</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                    </div>
+                    <div class="team-descr-results__link-team">
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/bbde1807a6c01de892b9b2b6abb451ed.webp"
+                      /><span class="team-descr-results__link-team-name"
+                        >FC Bochum</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-results__iteam">
+                  <a class="team-descr-results__link">
+                    <div
+                      class="team-descr-results__link-team team-descr-results__link-team-end"
+                    >
+                      <span
+                        class="team-descr-results__link-team-name results-team1"
+                        >Union Berlin</span
+                      ><img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/348ef7caaff8f045a14bac1b7d1419c2.webp"
+                      />
+                    </div>
+                    <div class="team-descr-results__link-score">
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >bvb</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >1</span
+                        >
+                      </div>
+                      <div class="team-descr-results__link-score-item">
+                        <span class="team-descr-results__link-score-item-text"
+                          >scf</span
+                        ><span
+                          class="team-descr-results__link-score-item-number"
+                          >2</span
+                        >
+                      </div>
+                    </div>
+                    <div class="team-descr-results__link-team">
+                      <img
+                        class="team-descr-results__link-team-logo"
+                        src="/BundesLigaNews/assets/images/bbb6ee8c99accf21b404f681048d8d2b.webp"
+                      /><span class="team-descr-results__link-team-name"
+                        >Bayern Munchen</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="team-descr-table__item">
+                  <a href="/BundesLigaNews/pages/results.html" class="team-descr-table__btn mt-1"
+                    >All fixtures</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="federation">
+        <div class="container">
+          <div class="widget-head title-main">
+            <h2 class="title-main__caption">THE FEDERATION</h2>
+            <div class="widget-arrow main-arrow">
+              <a class="widget-arrow__link"
+                ><img
+                  class="widget-arrow__link-img"
+                  src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+              /></a>
+            </div>
+          </div>
+          <ul class="federation__list">
+            <li class="federation__item">
+              <div class="tindings__right-block-link-body federation__arrow">
+                <div class="arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+                <h4 class="tindings__right-block-link-title federation__title">
+                  history
+                </h4>
+              </div>
+            </li>
+            <li class="federation__item">
+              <div class="tindings__right-block-link-body federation__arrow">
+                <div class="arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+                <h4 class="tindings__right-block-link-title federation__title">
+                  MISSION
+                </h4>
+              </div>
+            </li>
+            <li class="federation__item">
+              <div class="tindings__right-block-link-body federation__arrow">
+                <div class="arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+                <h4 class="tindings__right-block-link-title federation__title">
+                  TRANSPARENCY
+                </h4>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="gallery">
+        <div class="container">
+          <div class="widget-head title-main">
+            <h2 class="title-main__caption">Institutional Videos</h2>
+            <div class="widget-arrow main-arrow">
+              <a class="widget-arrow__link"
+                ><img
+                  class="widget-arrow__link-img"
+                  src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+              /></a>
+            </div>
+          </div>
+          <ul class="gallery__list">
+            <li class="gallery__item">
+              <a class="gallery__link" href="#">
+                <div class="videos__link-img-wrap">
+                  <img
+                    class="gallery__link-img"
+                    src="/BundesLigaNews/assets/images/d539164c8686b9b8efd90f71fad6eeca.webp"
+                  /><img
+                    class="videos__img-play"
+                    src="/BundesLigaNews/assets/images/b3eaf73c29c592cbfb8f3af9962aa790.webp"
+                  />
+                </div>
+                <div class="gallery__link-body">
+                  <span class="gallery__link-title"
+                    >Leverkusen back in title race</span
+                  >
+                  <h5 class="gallery__link-text">
+                    The late bloomer is in pole position to lead the line for
+                    Gernany ahead of the 2026 World Cup...
+                  </h5>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#">
+                <div class="videos__link-img-wrap">
+                  <img
+                    class="gallery__link-img"
+                    src="/BundesLigaNews/assets/images/aef8880e9e5b2d1b4aa2652d7749c1a7.webp"
+                  /><img
+                    class="videos__img-play"
+                    src="/BundesLigaNews/assets/images/b3eaf73c29c592cbfb8f3af9962aa790.webp"
+                  />
+                </div>
+                <div class="gallery__link-body">
+                  <span class="gallery__link-title"
+                    >DFB Cup quarter-final fixtures</span
+                  >
+                  <h5 class="gallery__link-text">
+                    The quarter-final draw has now been made with some
+                    fascinating match-ups in store.
+                  </h5>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a class="gallery__link" href="#">
+                <div class="videos__link-img-wrap">
+                  <img
+                    class="gallery__link-img"
+                    src="/BundesLigaNews/assets/images/4434e7f6c38380b4bb9c17ab3f37b723.webp"
+                  /><img
+                    class="videos__img-play"
+                    src="/BundesLigaNews/assets/images/b3eaf73c29c592cbfb8f3af9962aa790.webp"
+                  />
+                </div>
+                <div class="gallery__link-body">
+                  <span class="gallery__link-title"
+                    >Bremen set record against St. Pauli</span
+                  >
+                  <h5 class="gallery__link-text">
+                    Bremen secured an eighth consecutive Bundesliga victory
+                    against their North German rivals, a new club record.
+                  </h5>
+                  <span class="widget-card__body-date">15 november 2024</span>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="tidings">
+        <div class="container">
+          <div class="tindings__wrap">
+            <div class="tindings__left-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Top news</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <div class="tindings__inner">
+                <div class="tindings__inner-left-block">
+                  <a class="tindings__link" href="#">
+                    <div class="tindings__link-img-wrap">
+                      <img
+                        class="tindings__link-img"
+                        src="/BundesLigaNews/assets/images/e95236f612305e8ba2a52afa423da61c.webp"
+                      /><span class="tindings__link-slogan">Munchen</span>
+                    </div>
+                    <h5 class="tindings__link-title">
+                      Pubblicato il bando del Programma Executive in Management
+                      del Calcio per Operatori di Società Calcistiche della DCPS
+                    </h5>
+                    <p class="tindings__link-text">
+                      Anche quest&#039;anno il corso è organizzato in
+                      collaborazione con un partner prestigioso e qualificato
+                      come la SDA Bocconi School of Management...
+                    </p>
+                    <span class="widget-card__body-date">15 november 2024</span>
+                  </a>
+                </div>
+                <div class="tindings__inner-right-block">
+                  <ul class="tindings__list">
+                    <li class="tindings__item">
+                      <a
+                        class="tindings__item-link tindings__item-link-bn"
+                        href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/af1732db9c6209000f56e02cae2329fb.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Who is Piero Hincapié?
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            First match point against Belgium for qualification
+                            for the Nations League quarter expect the Italy I
+                            saw at the Oli
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/71956a4a1e219d309c5191bd46b45924.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            Matchday 15 highlights!
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Signed shirts, footballs other prizes up other and
+                            other prizes up for grabs until the man
+                          </p>
+                          <span class="widget-card__body-date"
+                            >16 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/eee0438104de8eb1b5602c8cab3014f2.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            2024/25 VBL season kicks off!
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            Official schedule for the Nations League: first two
+                            matches are at home on 21 and 25 February against
+                            Wales and Denmark
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="tindings__right-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Other news</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <ul class="tindings__list">
+                <li class="tindings__item">
+                  <a class="tindings__item-link tindings__item-link-bn" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/af47e2ebaac4dbab6cca05cc2554fb8d.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        FIFA Club World Cup Trophy
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        The new trophy is on display in the Bavarian capital,
+                        ahead of this summers inaugural 32-team competition in
+                        the USA.
+                      </p>
+                      <span class="widget-card__body-date"
+                        >19 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="tindings__item">
+                  <a class="tindings__item-link" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/d22bc9287aba1c2660f3c8c28ce68ec4.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        VBL Finals: Leipzig reclaim title
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        Leipzig are German eFootball champions for a record
+                        third time after beating Leverkusen.
+                      </p>
+                      <span class="widget-card__body-date"
+                        >18 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="tindings__item">
+                  <a class="tindings__item-link" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/ae8f41eaefb533b1d845c69c5804ae34.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        Who is Nathan Ngoumou?
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        The newly capped Cameroon international has been in fine
+                        form for Gladbach since returning from injury backstory?
+                      </p>
+                      <span class="widget-card__body-date"
+                        >20 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="banner">
+        <div class="container">
+          <a class="banner__link" href="#">
+            <!-- <img
+              class="banner__link-img"
+              src="/assets/images/e0bfcabca09071d75d234c64e00b51e1.webp"
+            /> -->
+          </a>
+        </div>
+      </div>
+      <div class="tidings">
+        <div class="container">
+          <div class="tindings__wrap">
+            <div class="tindings__left-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Femminile</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <div class="tindings__inner">
+                <div class="tindings__inner-left-block">
+                  <a class="tindings__link" href="#">
+                    <div class="tindings__link-img-wrap">
+                      <img
+                        class="tindings__link-img"
+                        src="/BundesLigaNews/assets/images/d7cb4244756628842dc415d64c07d9ad.webp"
+                      /><span class="tindings__link-slogan">Nazionale U18</span>
+                    </div>
+                    <h5 class="tindings__link-title">
+                      Il derby non si gioca, si vive: su Corriere dello Sport e
+                      Tuttosport mezza pagina dedicata alla sfida di domenica
+                      tra Roma e Lazio
+                    </h5>
+                    <p class="tindings__link-text">
+                      Manuela Giugliano, Valentina Giacinti e Giada Greggi da
+                      una parte, Eleonora Goldoni, Martina Piemonte ed
+                      Elisabetta Oliviero dallaltra pronte a darsi battaglia
+                      all&#039;interno di uno dei simboli di Roma, il
+                      Colosseo...
+                    </p>
+                    <span class="widget-card__body-date">15 november 2024</span>
+                  </a>
+                </div>
+                <div class="tindings__inner-right-block">
+                  <ul class="tindings__list">
+                    <li class="tindings__item">
+                      <a
+                        class="tindings__item-link tindings__item-link-bn"
+                        href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/28dceb6eb32b6b35e8556c4c3d0810db.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">
+                            W Champions League
+                          </h5>
+                          <p class="tindings__item-link-text">
+                            First match point against Belgium for qualification
+                            for the Nations League quarter finals. Spalletti: I
+                            expect the Italy I saw at the Olimpico
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/4298ab0dbf8c972ffd99cec36818b414.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">Lutto</h5>
+                          <p class="tindings__item-link-text">
+                            Signed shirts, footballs other prizes up other and
+                            other prizes up for grabs until December 15!
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                    <li class="tindings__item">
+                      <a class="tindings__item-link" href="#"
+                        ><img
+                          class="tindings__item-link-img"
+                          src="/BundesLigaNews/assets/images/21ceb24cb7a1708e3ea8df1a18a69dfb.webp"
+                        />
+                        <div class="tindings__item-link-box">
+                          <h5 class="tindings__item-link-title">Partner</h5>
+                          <p class="tindings__item-link-text">
+                            Official schedule for the Nations League: first two
+                            matches are at home on 21 and 25 February against
+                            Wales and Denmark
+                          </p>
+                          <span class="widget-card__body-date"
+                            >15 november 2024</span
+                          >
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="tindings__right-block">
+              <div class="widget-head title-main">
+                <h2 class="title-main__caption">Latest new</h2>
+                <div class="widget-arrow main-arrow">
+                  <a class="widget-arrow__link"
+                    ><img
+                      class="widget-arrow__link-img"
+                      src="/BundesLigaNews/assets/images/275ed2fcd5045a9118a7ff6471d06fc3.webp"
+                  /></a>
+                </div>
+              </div>
+              <ul class="tindings__list">
+                <li class="tindings__item">
+                  <a class="tindings__item-link tindings__item-link-bn" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/83ea277a4e57f5b698f99ef20d7b6e28.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        Who is Lukas Ullrich?
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        He is broken into Gladbach first team in the 2024/25
+                        season and has laid claim to the starting left-back
+                        position, but what else is there to know about
+                        international?
+                      </p>
+                      <span class="widget-card__body-date"
+                        >21 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="tindings__item">
+                  <a class="tindings__item-link" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/0379c8a3aaf76ca4045a5552f123fd58.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        Who is Denis Vavro?
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        Denis Vavro has ever-present at the heart of Wolfsburgs
+                        since joining on loan from Copenhagen.
+                      </p>
+                      <span class="widget-card__body-date"
+                        >20 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li class="tindings__item">
+                  <a class="tindings__item-link" href="#"
+                    ><img
+                      class="tindings__item-link-img"
+                      src="/BundesLigaNews/assets/images/af13d4b9676f4ceb410a56f85b2b2506.webp"
+                    />
+                    <div class="tindings__item-link-box">
+                      <h5 class="tindings__item-link-title">
+                        Who is Konstantinos Koulierakis?
+                      </h5>
+                      <p class="tindings__item-link-text">
+                        All the insight you need on Konstantinos Koulierakis,
+                        who is enjoying a superb first season at Wolfsburg
+                      </p>
+                      <span class="widget-card__body-date"
+                        >15 november 2024</span
+                      >
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-partner">
+        <div class="container">
+          <div
+            class="splide"
+            id="partnres-slider"
+            aria-label="partners-slider"
+            data-partners-slider
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/65886f7b698a675db3ecdca88d78f71f.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/62b5ed4222e249bfeb3c370f95f792c9.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/58d54a685ff9a121516aaf2034887c34.webp"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container">
+          <div class="footer__main-wrap">
+            <a class="footer__logo" href="/BundesLigaNews/"
+              ><img
+                class="footer__logo-img"
+                src="/BundesLigaNews/assets/images/logo.webp" /></a
+            ><span class="footer__text"
+              >© 2024 DFL Deutsche Fußball Liga GmbH</span
+            >
+            <div class="footer__box">
+              <ul class="footer__menu">
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/contacts.html" class="footer__link" href="#">contacts</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/news.html" class="footer__link" href="#">media</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/privacy.html" class="footer__link" href="#">Privacy</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

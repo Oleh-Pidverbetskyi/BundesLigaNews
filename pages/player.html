@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="gu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Player</title>
+    <meta name="description" content="Main" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="index" />
+    <link rel="icon" type="image/webp" href="/BundesLigaNews/assets/images/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_right_alt,clock_loader_40"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
+    />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
+    <script type="module" crossorigin src="/BundesLigaNews/assets/js/main.js"></script>
+    <link rel="stylesheet" crossorigin href="/BundesLigaNews/assets/styles/main.css">
+  </head>
+
+  <body>
+    <header class="header" data-navigation-active>
+      <div class="header-top">
+        <div class="container">
+          <div class="header-top__inner">
+            <ul class="header-top__menu">
+              <li class="header-top__menu-item">
+                <a href="/BundesLigaNews/pages/contacts.html" class="header-top__menu-link">Contacts</a>
+              </li>
+              <li class="header-top__menu-item header-top-menu-link--bord">
+                <a href="/BundesLigaNews/pages/contacts.html" class="header-top__menu-link">Media Area</a>
+              </li>
+              <li class="header-top__menu-item">
+                <a
+                  href="#partners"
+                  class="header-top__menu-link header-top-menu-link--bord"
+                  >Partners</a
+                >
+              </li>
+            </ul>
+            <ul class="header-top-list">
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link">Broadcaster</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link"> Common Ground </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link">DFL</a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link border-none">
+                  <img
+                    class="header-top-list__link-img"
+                    src="/BundesLigaNews/assets/images/logo.webp"
+                    alt="BundesLiga App"
+                  />
+                  <span class="header-top-list__link-text">Bundesliga App</span>
+                </a>
+              </li>
+              <li class="header-top-list__item">
+                <a href="/BundesLigaNews/" class="header-top-list__link border-none"
+                  ><img
+                    class="header-top-list__link-img"
+                    src="/BundesLigaNews/assets/images/logo.webp"
+                  /><span class="header-top-list__link-text"
+                    >fantasy manager</span
+                  ></a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="navigation">
+        <div class="container">
+          <div class="navigation__inner">
+            <a href="/BundesLigaNews/" class="logo">
+              <img
+                class="logo__img"
+                src="/BundesLigaNews/assets/images/logo.webp"
+                alt="main logo"
+              />
+            </a>
+            <input
+              class="burger burger--checkbox"
+              id="burger"
+              type="checkbox"
+              data-burger
+            />
+            <label class="burger__btn burger__btn--position" for="burger"
+              ><span class="burger__btn--off"></span
+            ></label>
+            <ul class="navigation__list">
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/">home</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/news.html">news</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/schedule.html">schedule</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/results.html">results</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/standings.html">Standings</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/reviews.html">reviews</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/videos.html">Videos</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/post.html">post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/video-post.html">video post</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/clubs.html">Clubs</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/club.html">Club</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/player.html">player</a>
+              </li>
+              <li class="navigation__item">
+                <a class="navigation__link" href="/BundesLigaNews/pages/contacts.html">Contacts</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <ul class="navigation__list navigation-mobile">
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/"> home </a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/news.html">news</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/schedule.html">schedule</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/results.html">results</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/standings.html">standings</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/reviews.html">Reviews</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/videos.html">Videos</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/post.html">post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/video-post.html">video post</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/clubs.html">Clubs</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/club.html">Club</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/player.html">player</a>
+          </li>
+          <li class="navigation__item">
+            <a class="navigation__link" href="/BundesLigaNews/pages/contacts.html">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <div class="player">
+        <div class="container">
+          <nav aria-label="breadcrumb">
+            <ul class="breadcrumbs" data-breadcrumbs-current>
+              <li class="breadcrumbs__item">
+                <a href="/BundesLigaNews/" class="breadcrumbs__link">Home</a>
+                <span class="material-symbols-outlined"> arrow_right_alt </span>
+              </li>
+              <li class="breadcrumbs__item" aria-current="page"></li>
+            </ul>
+          </nav>
+          <div class="player__wrap">
+            <div class="player__inner">
+              <div class="player__left-block">
+                <div class="player-box">
+                  <span class="player-box__number reset-span">10</span>
+                  <div class="player-box__nickname">
+                    <span class="player-box__name reset-span">Julian</span
+                    ><span class="player-box__surname reset-span">Brandt</span>
+                  </div>
+                </div>
+                <ul class="player-head__list reset-list">
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span">Club</span
+                    ><a class="player-head__item-link reset-link" href="#"
+                      >Borussia Dortmund</a
+                    >
+                  </li>
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span"
+                      >Position</span
+                    ><span class="player-head__item-descr reset-span"
+                      >Midfielder</span
+                    >
+                  </li>
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span"
+                      >Birthday</span
+                    ><span class="player-head__item-descr reset-span"
+                      >02.05.1996 (28 years)</span
+                    >
+                  </li>
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span"
+                      >Nationality</span
+                    >
+                    <div class="player-head__item-nationality">
+                      <span class="player-head__item-descr reset-span"
+                        >German </span
+                      ><img
+                        class="player-head__item-flag"
+                        src="/BundesLigaNews/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                      />
+                    </div>
+                  </li>
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span">Height</span
+                    ><span class="player-head__item-descr reset-span"
+                      >185 cm</span
+                    >
+                  </li>
+                  <li class="player-head__item">
+                    <span class="player-head__item-text reset-span">
+                      Weight</span
+                    ><span class="player-head__item-descr reset-span"
+                      >83 kg</span
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="player__right-block">
+                <div class="player-head__img-wrap">
+                  <img
+                    class="player-head__img"
+                    src="/BundesLigaNews/assets/images/4bd15caec1c6f5f668dcc24ea60d1f1c.webp"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="player-descr">
+        <div class="container">
+          <h2 class="team-descr-squad__title">
+            Julian Brandt Stats season 2024-2025
+          </h2>
+          <ul class="reset-list team-descr-stats__list player-descr-stat">
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span">Goals</span
+              ><span class="team-descr-stats__item-number reset-span">1</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span">Cards</span
+              ><span class="team-descr-stats__item-number reset-span">27</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Yellow cards</span
+              ><span class="team-descr-stats__item-number reset-span">24</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Crosses from open play</span
+              ><span class="team-descr-stats__item-number reset-span">119</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Distance covered (km)</span
+              ><span class="team-descr-stats__item-number reset-span"
+                >1259.6</span
+              >
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Fouls committed</span
+              ><span class="team-descr-stats__item-number reset-span">110</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span">Goals</span
+              ><span class="team-descr-stats__item-number reset-span">22</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Intensive runs</span
+              ><span class="team-descr-stats__item-number reset-span"
+                >7703</span
+              >
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Own goals</span
+              ><span class="team-descr-stats__item-number reset-span">0</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Successful passes from open play (%)</span
+              ><span class="team-descr-stats__item-number reset-span"
+                >89.1</span
+              >
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Penalties</span
+              ><span class="team-descr-stats__item-number reset-span">3</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Penalties scored</span
+              ><span class="team-descr-stats__item-number reset-span">3</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span">Shots</span
+              ><span class="team-descr-stats__item-number reset-span">153</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Shots against post and bar</span
+              ><span class="team-descr-stats__item-number reset-span">1</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span">Sprints</span
+              ><span class="team-descr-stats__item-number reset-span"
+                >2486</span
+              >
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Aerial duels won</span
+              ><span class="team-descr-stats__item-number reset-span">164</span>
+            </li>
+            <li class="team-descr-stats__item">
+              <span class="team-descr-stats__item-text reset-span"
+                >Duels won</span
+              ><span class="team-descr-stats__item-number reset-span">916</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="player-descr">
+        <div class="container">
+          <ul class="team-descr-results__list reset-list">
+            <li class="team-descr-results__iteam">
+              <h5 class="player-descr-game__title">Julian Brandt Last match</h5>
+              <div class="team-descr-results__date">
+                <span class="team-descr-results__day reset-span">
+                  Saturday </span
+                ><span class="team-descr-results__month reset-span"
+                  >2 November</span
+                >
+              </div>
+              <a class="team-descr-results__link reset-link">
+                <div
+                  class="team-descr-results__link-team team-descr-results__link-team-end"
+                >
+                  <span class="team-descr-results__link-team-name"
+                    >Borussia Dortmund</span
+                  ><img
+                    class="team-descr-results__link-team-logo"
+                    src="/BundesLigaNews/assets/images/e05e0c5b9e9ea978a50866af2bad9fa3.webp"
+                  />
+                </div>
+                <div class="team-descr-results__link-score">
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >bvb</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >3</span
+                    >
+                  </div>
+                  <div class="team-descr-results__link-score-item">
+                    <span
+                      class="team-descr-results__link-score-item-text reset-span"
+                      >rbl</span
+                    ><span
+                      class="team-descr-results__link-score-item-number reset-span"
+                      >1</span
+                    >
+                  </div>
+                </div>
+                <div class="team-descr-results__link-team">
+                  <img
+                    class="team-descr-results__link-team-logo"
+                    src="/BundesLigaNews/assets/images/8b08ef0705c1aa6ab5b20e0fd0fbe827.webp"
+                  /><span class="team-descr-results__link-team-name"
+                    >RB Leipzig</span
+                  >
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="player-descr">
+        <div class="container">
+          <h2 class="team-descr-squad__title">Julian Brandt Career</h2>
+          <div class="player-career">
+            <h5 class="player-descr-game__title">Julian Brandt Last match</h5>
+            <div class="player-career-year">
+              <span class="player-career-year-text reset-span"
+                >Current season stats</span
+              ><span class="player-career-year-number reset-span"
+                >2024-2025</span
+              >
+            </div>
+            <ul
+              class="player-descr-stat reset-list team-descr-stats__list player-career__list"
+            >
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span"
+                  >Appearances</span
+                ><span class="team-descr-stats__item-number reset-span">1</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span">Goals</span
+                ><span class="team-descr-stats__item-number reset-span"
+                  >24</span
+                >
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span"
+                  >Assists</span
+                ><span class="team-descr-stats__item-number reset-span"
+                  >110</span
+                >
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span"
+                  >Ball actions</span
+                ><span class="team-descr-stats__item-number reset-span"
+                  >22</span
+                >
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span"
+                  >Distance (km)</span
+                ><span class="team-descr-stats__item-number reset-span">0</span>
+              </li>
+              <li class="team-descr-stats__item">
+                <span class="team-descr-stats__item-text reset-span"
+                  >Penalties</span
+                ><span class="team-descr-stats__item-number reset-span"
+                  >916</span
+                >
+              </li>
+            </ul>
+            <div class="player-carer-box">
+              <h5 class="player-carer-box-title">Julian Brandt history</h5>
+              <p class="player-carer-box-text">
+                Julian Brandt was born on 2 May 1996 in Bremen and plays for
+                Borussia Dortmund.
+              </p>
+            </div>
+            <div class="player-carer-box">
+              <h5 class="player-carer-box-title">Current season 2024/25</h5>
+              <p class="player-carer-box-text">
+                In the ongoing season, Julian Brandt has scored one goal and
+                takes eighth place within his squad. He shares this rank with
+                Julian Ryerson and Ramy Bensebaini. So far, he has taken 19
+                shots at goal. With this result he has secured himself, along
+                with Jamie Gittens, second place on the team-internal
+                leaderboard for this category. With 29 passes to a shot, the
+                player with the shirt number 10 presently has the fourth-most in
+                the league. He was in the starting line-up in all previous 11
+                games of the season. Of these, he won six games with his club.
+              </p>
+            </div>
+            <div class="player-carer-box">
+              <h5 class="player-carer-box-title">
+                Bundesliga career and records
+              </h5>
+              <p class="player-carer-box-text">
+                Julian Brandt has played 335 matches in the course of his career
+                in the Bundesliga. Of these, he has won 178. He has netted 66
+                goals during his appointments in the Bundesliga. Thus far, he
+                has completed 170 matches with his present squad. Here, Julian
+                Brandt has scored a total of 32 goals. With a total of 335
+                matches played throughout the course of his career in the
+                Bundesliga, he currently has played the seventh-most career
+                matches. With a total of 66 goals in his Bundesliga career so
+                far, he presently takes fifth place on the active scoring chart.
+              </p>
+            </div>
+            <div class="player-carer-box">
+              <h5 class="player-carer-box-title">International appointments</h5>
+              <p class="player-carer-box-text">
+                Up to now, Julian Brandt has played 48 international matches for
+                Germany. He scored a total of three goals in these games. He
+                claimed the Confederations Cup with Germany in 2017. Julian
+                Brandt won the DFB-Pokal in 2020/21 with Borussia Dortmund.
+              </p>
+            </div>
+            <div class="player-carer-box">
+              <p class="player-carer-box-text player-carer-box-text__small">
+                Updated a day ago
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="player-descr" id="team-trophy">
+        <div class="container">
+          <h2 class="team-descr-squad__title">trophies</h2>
+          <div class="cup" data-cups-slider>
+            <section id="cups-slider" class="splide" aria-label="cups slider">
+              <div class="splide__arrows">
+                <button
+                  class="splide__arrow splide__arrow--prev slider-btn slider-btn-prev"
+                >
+                  <span
+                    class="material-icons-outlined chevron_left slider-btn-icon"
+                  >
+                    chevron_left
+                  </span>
+                </button>
+                <button
+                  class="splide__arrow splide__arrow--next slider-btn slider-btn-next"
+                >
+                  <span
+                    class="material-icons-outlined chevron_right slider-btn-icon"
+                  >
+                    chevron_right
+                  </span>
+                </button>
+              </div>
+              <div class="splide__track">
+                <ul class="splide__list">
+                  <li class="splide__slide">
+                    <a class="cup__link"
+                      ><img
+                        class="cup__link-img"
+                        src="/BundesLigaNews/assets/images/4fd5d8bec2823fe5e3e3d8d5f1699064.webp"
+                      /><span class="cup__link-text">season 2024-25</span>
+                      <h6 class="cup__link-title">euro super cup</h6>
+                    </a>
+                  </li>
+                  <li class="splide__slide">
+                    <a class="cup__link"
+                      ><img
+                        class="cup__link-img"
+                        src="/BundesLigaNews/assets/images/4f38030ce67de81f10aaf383442f619b.webp"
+                      /><span class="cup__link-text">season 2024-25</span>
+                      <h6 class="cup__link-title">national cup</h6>
+                    </a>
+                  </li>
+                  <li class="splide__slide">
+                    <a class="cup__link"
+                      ><img
+                        class="cup__link-img"
+                        src="/BundesLigaNews/assets/images/01665a9f3ab6d60586e681e2226e249e.webp"
+                      /><span class="cup__link-text">season 2024-25</span>
+                      <h6 class="cup__link-title">chempion league</h6>
+                    </a>
+                  </li>
+                  <li class="splide__slide">
+                    <a class="cup__link"
+                      ><img
+                        class="cup__link-img"
+                        src="/BundesLigaNews/assets/images/72a7ff5a63bb19d10bd71f2576439f63.webp"
+                      /><span class="cup__link-text">season 2024-25</span>
+                      <h6 class="cup__link-title">international cup</h6>
+                    </a>
+                  </li>
+                  <li class="splide__slide">
+                    <a class="cup__link"
+                      ><img
+                        class="cup__link-img"
+                        src="/BundesLigaNews/assets/images/32aa4d9667d8d9527ffdad3d64d4690a.webp"
+                      /><span class="cup__link-text">season 2025-26</span>
+                      <h6 class="cup__link-title">world cup</h6>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+      <div class="player-descr player__other">
+        <div class="container">
+          <h2 class="team-descr-squad__title">other players</h2>
+          <ul class="team-descr-squad__list">
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/dfe562dc8a2024b56808cb3f1ba1f1a4.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">9</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Serhou</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Guirassy</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/1d28d77930b8e857a70714ddbc0a2be4.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/c640fbbe3fd85e1fa2e89d69f4bfd7ce.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">14</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Maximilian</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Beier</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/60fd86ffd12ac5b0c0ac33865ba2a9d0.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">16</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Julien</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Duranville</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/2e10c67aba5b33cec82cd79f862a898b.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/3d40a4297998b0d4b143b90227e970d9.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">21</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Donyell</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Malen</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/3365720483fab9f0da50c2d04358240e.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/3675a84db92d98fbccfcede150c60d5c.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">32</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Jordi</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Paulina</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/3365720483fab9f0da50c2d04358240e.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/ad01c03670a2301d5b4ea2d3659aeaeb.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">20</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Marcel</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Sabitzer</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/953b80ad7fa88c7c4e7bb3a3549b0163.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/2297e9f594966708d1775dacb3b9f3bd.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">40</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Nikklas</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Jessen</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                  />
+                </div>
+              </a>
+            </li>
+            <li class="team-descr-squad__item">
+              <a class="team-descr-squad__link" href="#">
+                <div class="team-descr-squad__link-img-wrap">
+                  <img
+                    class="team-descr-squad__link-img"
+                    src="/BundesLigaNews/assets/images/faca0cd79ffe57a3f8a88303d2431763.webp"
+                  />
+                </div>
+                <div class="team-descr-squad__link-number">46</div>
+                <div class="team-descr-squad__link-name">
+                  <span class="team-descr-squad__link-nickname">Ayman</span
+                  ><span class="team-descr-squad__link-nickname-bold"
+                    >Azhil</span
+                  >
+                </div>
+                <div class="team-descr-squad__link-flag">
+                  <img
+                    class="team-descr-squad__link-flag-img"
+                    src="/BundesLigaNews/assets/images/9b16026dd69fb273b5523e49fe58c1fd.webp"
+                  />
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-partner">
+        <div class="container">
+          <div
+            class="splide"
+            id="partnres-slider"
+            aria-label="partners-slider"
+            data-partners-slider
+          >
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/65886f7b698a675db3ecdca88d78f71f.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/62b5ed4222e249bfeb3c370f95f792c9.webp"
+                  /></a>
+                </li>
+                <li class="splide__slide footer-partner__item">
+                  <a
+                    class="footer-partner__link footer-partner__link-br"
+                    href="#"
+                    ><img
+                      class="footer-partner__img"
+                      src="/BundesLigaNews/assets/images/58d54a685ff9a121516aaf2034887c34.webp"
+                  /></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__main">
+        <div class="container">
+          <div class="footer__main-wrap">
+            <a class="footer__logo" href="/BundesLigaNews/"
+              ><img
+                class="footer__logo-img"
+                src="/BundesLigaNews/assets/images/logo.webp" /></a
+            ><span class="footer__text"
+              >© 2024 DFL Deutsche Fußball Liga GmbH</span
+            >
+            <div class="footer__box">
+              <ul class="footer__menu">
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/contacts.html" class="footer__link" href="#">contacts</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/news.html" class="footer__link" href="#">media</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/BundesLigaNews/pages/privacy.html" class="footer__link" href="#">Privacy</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
